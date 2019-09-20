@@ -1,15 +1,15 @@
+Welcome to the wiki!
 
+**bkindwscf** manages the deployment lifecycle of CAP in various Kubernetes backends. 
 
-bkindwscf manages the deployment lifecycle of CAP in various Kubernetes backends. 
-
+# Description
 It aims to reproduce local environment in other platforms, mostly for development, demos and QA. 
 Uses kind (or minikube) to spin up a local kubernetes cluster from your Docker host with SCF, and comes also with a docker image to handle oneline deployments.
 
 It can be used in a CI, and allows deployment of CAP in other platform as well (caasp,  minikube).
 
+# Basic features
 
-Basic features:
+# Cookbook
 
-Cookbook:
-
-Deployment setups: 
+# Deployment setups: 
