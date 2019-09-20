@@ -25,7 +25,7 @@ At the end of the process, you should be already logged in CloudFoundry and be a
 
 In any case, you can login
 
-    $> make login
+    $> [..] make login
 
 or source the envrc if you want to interact with your cluster manually (e.g. running `kubectl` commands)
 
@@ -35,3 +35,6 @@ or source the envrc if you want to interact with your cluster manually (e.g. run
     $> kubectl get pods ...
 
 Your kubeconfig will be in `buildkind/kubeconfig`
+
+To try out your SCF install, you can push a sample app by
+    $> [..] make sample
