@@ -19,7 +19,7 @@ if not present.
 Needs an Openstack's `openrc.sh` sourced for the terraform-openstack provider.
 Adds an ssh key to ssh-agent if not present, and injects it into the machines.
 
-## Destroying the CaaSP4 on Openstack deployment
+## Destroying the deployment of CaaSP4 on Openstack
 
 Since the infrastructure is living on Openstack, instead of deleting the
 corresponding `build` folder, please run:
