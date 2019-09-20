@@ -1,0 +1,14 @@
+You can switch the context when you run the make targets by specifying `CLUSTER_NAME` as environment variable. 
+
+If the kind backend is used (which is by default), it will create a new docker container and will create a cluster associated with that name.
+
+**Note** In case you don't specify any `CLUSTER_NAME`, it will set it as `kind` by default. Remember to carry on the `CLUSTER_NAME` environment variable in all the make targets you run, as each one will be executed on the context of the specified cluster.
+
+_**Example of usage:**_ 
+
+    $> pushd bkindwscf
+    $> CLUSTER_NAME=test1 make kind
+    $> CLUSTER_NAME=test2 make clean
+    $> CLUSTER_NAME=test3 make all smoke
+
+After a new cluster is created (e.g. by running `CLUSTER_NAME=test make kind`) a new folder will be created with the name of the cluster with `build` prefixed (e.g. `buildtest`) containing an `.envrc` file which can be sourced and a `kubeconfig` file to connect to the cluster.
