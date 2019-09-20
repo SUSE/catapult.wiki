@@ -7,14 +7,14 @@ We will try to have a deployment of [SCF](https://github.com/SUSE/scf) locally, 
 
 The following commands assumes to be run inside `bkindwscf/`. When you create a new cluster, by default a new ```build<clustername>/``` directory will be created inside, after the kubernetes cluster is up and ready.
 
-In case you don't specify any `CLUSTER_NAME`, it will set it as `kind` by default.
+**Note** In case you don't specify any `CLUSTER_NAME`, it will set it as `kind` by default. Remember to carry on the `CLUSTER_NAME` environment variable in all the make targets you run, as each one will be executed on the context of the specified cluster.
 
 _**Example of usage:**_ 
 
     $> pushd bkindwscf
-    $> make ...
-    $> KUBECONFIG=build/kubeconfig kubectl get pods ...
-
+    $> CLUSTER_NAME=test1 make kind
+    $> CLUSTER_NAME=test2 make clean
+    $> CLUSTER_NAME=test3 make all smoke
 
 Deploying [SCF](https://github.com/SUSE/scf) from the latest public chart is as simple as:
 
