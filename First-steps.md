@@ -32,3 +32,6 @@ or source the envrc if you want to interact with your cluster manually (e.g. run
     $> source buildkind/.envrc
     ...
     $> source build<clustername>/.envrc
+    $> kubectl get pods ...
+
+Your kubeconfig will be in `buildkind/kubeconfig`
