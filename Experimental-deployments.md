@@ -1,7 +1,7 @@
 
 ### Deploying with Diego
 
-**Note** Currently this way of deployment isn't working
+**Note**: Currently this way of deployment isn't working
 
 You need to disable eirini with: ```ENABLE_EIRINI=false```
 
