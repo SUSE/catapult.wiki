@@ -14,18 +14,18 @@ Deploying [SCF](https://github.com/SUSE/scf) from the latest public chart is as 
 
 At the end of the process, you should be already logged in CloudFoundry and be able to `cf push`.
 
-In any case, you can login
+In any case, you can login:
 
     $> [..] make login
 
-or source the envrc if you want to interact with your cluster manually (e.g. running `kubectl` commands)
+or source the envrc if you want to interact with your cluster manually (e.g. running `kubectl` commands):
 
     $> source buildkind/.envrc
     ...
     $> source build<clustername>/.envrc
     $> kubectl get pods ...
 
-Your kubeconfig will be in `buildkind/kubeconfig`
+Your kubeconfig will be in `buildkind/kubeconfig`. You can also install `direnv`, and the `.envrc` will get loaded automatically when you enter the build dir, and unloaded when you exit.
 
 To try out your SCF install, you can push a sample app by
 
