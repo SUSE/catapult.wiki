@@ -1,9 +1,7 @@
 
 The make targets can be executed separated, the only dependency is that some of them might require the cluster up.
 
-## Kind
-
-### Create a k8s cluster
+### Create a k8s cluster with kind
 
     $> make kind
 
@@ -40,6 +38,12 @@ To accomplish that, after you have a deployment running, edit the file ```build/
 You can specify a default stack with ```DEFAULT_STACK```. e.g. to set a different default with an already existing deployment. You can just do:
 
     $> DEFAULT_STACK=cflinuxfs3 make gen-config upgrade
+
+### Login in
+
+Once the deployment of [SCF](https://github.com/SUSE/scf) succeeded, you can also manually login to your cluster if needed:
+
+    $> make login
 
 ### Upgrading from a new chart
 
