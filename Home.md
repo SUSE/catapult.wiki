@@ -28,4 +28,4 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 * [[Deploy an helm chart from an URL]]
 * [[Minikube]]
 * [[Caasp]]
-* [[Deploy Official CF Eirini release]]
+* [[Deploy CF Eirini release]]
