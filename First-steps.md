@@ -39,3 +39,5 @@ Your kubeconfig will be in `buildkind/kubeconfig`
 To try out your SCF install, you can push a sample app by
 
     $> [..] make sample
+
+Now that we have tried a local deployment, check out in the wiki how it can be used to drive deployments on remote backends as well (e.g. caasp)!
