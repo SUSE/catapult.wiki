@@ -21,7 +21,7 @@ In any case, you can login:
 or source the envrc if you want to interact with your cluster manually (e.g. running `kubectl` commands):
 
     $> source buildkind/.envrc
-    ...
+    or
     $> source build<clustername>/.envrc
     $> kubectl get pods ...
 
