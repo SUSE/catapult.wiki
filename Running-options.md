@@ -1,0 +1,48 @@
+
+The make targets can be executed separated, the only dependency is that some of them might require the cluster up.
+
+## Kind
+
+### Create a k8s cluster
+
+    $> make kind
+
+The kubeconfig will be available under ```build/kubeconfig```.
+
+### Start a cluster
+
+    $> make start
+
+### Stop a running cluster
+
+    $> make stop
+
+### Cleaning up
+
+    $> make clean
+
+Or if the cluster was started but the build dir was lost:
+
+    $> make force-clean
+
+To recover a kubeconfig from a previous deployment:
+
+    $> make recover
+
+### Upgrading a deployment
+
+You might want to tweak the values file after a deployment, to experiment e.g. different env variables or upgrade from another chart.
+
+To accomplish that, after you have a deployment running, edit the file ```build/scf-config-values.yaml``` and run ```make upgrade``` with the same options.
+
+### Overriding a default stack
+
+You can specify a default stack with ```DEFAULT_STACK```. e.g. to set a different default with an already existing deployment. You can just do:
+
+    $> DEFAULT_STACK=cflinuxfs3 make gen-config upgrade
+
+### Upgrading from a new chart
+
+You can also test upgrades, by just providing a new chart, regenerating the configs and triggering an helm upgrade:
+
+    $> CHART_URL="xxx" DEFAULT_STACK=cflinuxfs3 make chart gen-config upgrade
