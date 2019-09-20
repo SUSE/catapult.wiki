@@ -14,7 +14,13 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 
 * [[First steps]]
 * [[Run in Docker]]
-* (advanced!) [[Running options]]
+
+## Advanced topics!
+
+* [[Running options]]
+* [[Running SCF tests]] 
+* [[Build and run SCF]]
+* [[Build stemcells]]
 
 # Deployment setups
 
@@ -22,3 +28,4 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 * [[Deploy an helm chart from an URL]]
 * [[Minikube]]
 * [[Caasp]]
+* [[Deploy Official CF Eirini]]
