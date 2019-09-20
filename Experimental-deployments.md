@@ -5,31 +5,24 @@
 
 You need to disable eirini with: ```ENABLE_EIRINI=false```
 
-    $> CHART_URL="https://s3.amazonaws.com/xxx.zip" \
-    DOCKER_REGISTRY="my.private.registry" \
-    DOCKER_ORG="my-org" \
-    DOCKER_USERNAME="" \
-    DOCKER_PASSWORD="" \
-    ENABLE_EIRINI="false" \
-    make all
+    $> [...] ENABLE_EIRINI="false" make all
 
 ### Deploying SCFv3 (with cf-operator)
 
 Setting `SCF_OPERATOR=true` enables SCFv3 deployment.
 You can also tweak the CHART_URL to point to a specific chart, it defaults to latest from `v3-develop` branch in the SCF repository.
 
-    $> SCF_OPERATOR=true make all
+    $> [...] SCF_OPERATOR=true make all
 
 ### Deploying from private Docker registries
 
-You need to specify the following environment variables when running the make target:
+You need to specify `DOCKER_REGISTRY`,`DOCKER_ORG`,`DOCKER_USERNAME` and `DOCKER_PASSWORD` environment variables when running the make target, for example:
 
-```
-    DOCKER_REGISTRY="my.private.registry"
-    DOCKER_ORG="my-org"
-    DOCKER_USERNAME="xxxx"
-    DOCKER_PASSWORD="xxxx"
-```
+    $> [...] DOCKER_PASSWORD="xxxx" \
+             DOCKER_USERNAME="xxxx" \
+             DOCKER_ORG="my-org" \
+             DOCKER_REGISTRY="my.private.registry" \
+             make all
 
 ## Deploying Eirini release from CF
 
