@@ -12,3 +12,5 @@ _**Example of usage:**_
     $> CLUSTER_NAME=test3 make all smoke
 
 After a new cluster is created (e.g. by running `CLUSTER_NAME=test make kind`) a new folder will be created with the name of the cluster with `build` prefixed (e.g. `buildtest`) containing an `.envrc` file which can be sourced and a `kubeconfig` file to connect to the cluster.
+
+If you want to change between different clusters' build folder, install `direnv`, and the `.envrc` will get loaded automatically when you enter the build dir, and unloaded when you exit.
