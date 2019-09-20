@@ -18,3 +18,4 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 # Deployment setups
 
 * [[Local requirements]]
+* [[Deploy an helm chart from an URL]]
