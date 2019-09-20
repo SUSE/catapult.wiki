@@ -4,12 +4,15 @@ If you run the project locally, you need to be sure to have those software insta
 
 **Requirements:**
 
-* wget
+
 * Helm (>2.12, https://github.com/helm/helm/issues/5054)
 * Kubectl
 * cf-cli (for logging and running smoke tests)
 * Docker running on the host
 * Go (only to run smoke and cats tests)
+* wget
+* jq
+* On MACOSX, you will need GNU versions of coreutils, awk, sed, etc
 
 ### Get deps:
 
