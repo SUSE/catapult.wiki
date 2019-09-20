@@ -8,8 +8,13 @@ Uses kind (or minikube) to spin up a local kubernetes cluster from your Docker h
 
 It can be used in a CI, and allows deployment of CAP in other platform as well (caasp,  minikube).
 
+
 # Basic features
+
 
 # Cookbook
 
-# Deployment setups: 
+
+# Deployment setups
+
+* [[Local requirements]]
