@@ -2,7 +2,7 @@ You can switch the context when you run the make targets by specifying `CLUSTER_
 
 If the kind backend is used (which is by default), it will create a new docker container and will create a cluster associated with that name.
 
-**Note** In case you don't specify any `CLUSTER_NAME`, it will set it as `kind` by default. Remember to carry on the `CLUSTER_NAME` environment variable in all the make targets you run, as each one will be executed on the context of the specified cluster.
+**Note** In case you don't specify any `CLUSTER_NAME`, it will set it as `kind` by default. Remember to carry on the `CLUSTER_NAME` environment variable in all the make targets you run, as each one will be executed in the context of the specified cluster.
 
 _**Example of usage:**_ 
 
