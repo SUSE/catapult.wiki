@@ -5,7 +5,7 @@
 
 You need to disable eirini with: ```ENABLE_EIRINI=false```
 
-    $> [...] ENABLE_EIRINI="false" make all
+    $> [...] ENABLE_EIRINI=false make all
 
 ### Deploying SCFv3 (with cf-operator)
 
