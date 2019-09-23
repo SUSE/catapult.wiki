@@ -1,7 +1,7 @@
 
 ### Deploying with Diego
 
-**Note**: Currently this way of deployment isn't working
+**Note**: Kind/EKCP usage - Check swapaccounting is set into the nodes which are running kind!
 
 You need to disable eirini with: ```ENABLE_EIRINI=false```
 
