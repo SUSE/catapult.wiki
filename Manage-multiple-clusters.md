@@ -4,13 +4,25 @@ If the kind backend is used (which is by default), it will create a new docker c
 
 **Note** In case you don't specify any `CLUSTER_NAME`, it will set it as `kind` by default. Remember to carry on the `CLUSTER_NAME` environment variable in all the make targets you run, as each one will be executed in the context of the specified cluster.
 
-_**Example of usage:**_ 
-
-    $> pushd bkindwscf
-    $> CLUSTER_NAME=test1 make kind
-    $> CLUSTER_NAME=test2 make clean
-    $> CLUSTER_NAME=test3 make all smoke
-
 After a new cluster is created (e.g. by running `CLUSTER_NAME=test make kind`) a new folder will be created with the name of the cluster with `build` prefixed (e.g. `buildtest`) containing an `.envrc` file which can be sourced and a `kubeconfig` file to connect to the cluster.
 
 If you want to easily change between different clusters' build folders, install `direnv`, and the `.envrc` will get loaded automatically when you enter the build dir, and unloaded when you exit.
+
+
+## Examples
+
+Always in the bkindwscf folder:
+
+    $> pushd bkindwscf
+
+Create a new cluster named `test1`:
+
+    $> [..] CLUSTER_NAME=test1 make kind
+
+Destroy `test2`:
+
+    $> [..] CLUSTER_NAME=test2 make clean
+
+Deploy a new ``test3` and run smoke test on it:
+
+    $> [..] CLUSTER_NAME=test3 make all smoke
