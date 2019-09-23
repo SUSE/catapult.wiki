@@ -10,6 +10,6 @@ From then on you can call the other make targets regularly, by doing:
 
 ## Deleting the setup
 
-    $> rm build<your-cluster-name>
+    $> rm -rf build<your-cluster-name>
 
 Since bkindwscf doesn't know about the deployment of the cluster, you will need to delete it on your own.
