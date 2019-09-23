@@ -1,5 +1,3 @@
-# Importing your own k8s cluster
-
 Simply do:
 
     $> CLUSTER_NAME=<your-cluster-name> make buildir && cp <your-kubeconfig> build<your-cluster-name>/
