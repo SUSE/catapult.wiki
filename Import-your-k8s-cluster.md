@@ -5,7 +5,7 @@ Simply do:
 
 From then on you can call the other make targets regularly, by doing:
 
-    $> CLUSTER_NAME=<your-cluster-name> foo
+    $> CLUSTER_NAME=<your-cluster-name> make foo
 
 
 ## Deleting the setup
