@@ -55,3 +55,9 @@ Destroying a remote cluster named "test"
 Creating a remote cluster named "test" (and removing the old one)
 
     $> [..] CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make kind
+
+
+Destroying (even if wasn't created in your box) a remote cluster named "test"
+
+    $> [..] CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make force-clean
+
