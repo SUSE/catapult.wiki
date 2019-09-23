@@ -13,7 +13,7 @@ There are two ways to get the kubeconfig of a cluster already running in ekcp:
 or run the `make recover` target, which retrieves the cluster data and recreates the cluster build folder:
 
 ```
-$> CLUSTER_NAME=concourse EKCP_HOST=<master_ip>:<master_port> make recover 
+$> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make recover 
 ```
 ## Accessing to the cluster network
 
@@ -36,7 +36,13 @@ To access to the cluster services, now you can set `https_proxy=socks5://127.0.0
 If the proxy pod is not present, you can deploy it inside the cluster with bkindwscf:
 
 ```
-$> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make ingress
+$>  [..] CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make ingress
+```
+
+Now if you want to login and push an app to your cluster, set `EKCP_PROXY=1` on front of your commands:
+
+```
+$> [..]  EKCP_PROXY=1 EKCP_HOST=<master_ip>:<master_port> make login sample
 ```
 
 ## Examples
