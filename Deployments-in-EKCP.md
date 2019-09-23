@@ -4,6 +4,41 @@ Once you have an EKCP host, the only thing needed to consume the API is to confi
 
 bkindwscf will use as a context for your cluster `CLUSTER_NAME`, and will translate all destroy/create cluster commands to api calls.
 
+## Get your kubeconfig
+
+There are two ways to get the kubeconfig of a cluster already running in ekcp:
+
+- You can browse to the EKCP UI and retrieve the cluster Kubeconfig ( e.g. `http://<master_ip>:<master_port>/ui`). 
+
+or run the `make recover` target, which retrieves the cluster data and recreates the cluster build folder:
+
+```
+$> CLUSTER_NAME=concourse EKCP_HOST=<master_ip>:<master_port> make recover 
+```
+## Accessing to the cluster network
+
+See the [EKCP wiki page](https://github.com/mudler/ekcp/wiki/Access-to-cluster-network) about this topic. 
+
+bkindwscf supports the socks5 method  out of the box, and implements two make targets to automatically set up  a tunnel to your cluster.
+
+
+Always with bkindwscf, in another terminal run:
+
+
+```
+$> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make ingress-forward
+```
+
+This command will bind the local port `2224` to the service running on the kube cluster, don't forget to kill it manually when you are done.
+
+To access to the cluster services, now you can set `https_proxy=socks5://127.0.0.1:2224` in front of your commands that requires to access to the network (e.g. `https_proxy=socks5://127.0.0.1 cf login ..`).
+
+If the proxy pod is not present, you can deploy it inside the cluster with bkindwscf:
+
+```
+$> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make ingress
+```
+
 ## Examples
 
 Destroying a remote cluster named "test"
