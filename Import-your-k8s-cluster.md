@@ -1,6 +1,7 @@
 Simply do:
 
-    $> CLUSTER_NAME=<your-cluster-name> make buildir && cp <your-kubeconfig> build<your-cluster-name>/
+    $> CLUSTER_NAME=<your-cluster-name> make buildir
+    $> cp <your-kubeconfig> build<your-cluster-name>/
 
 From then on you can call the other make targets regularly, by doing:
 
