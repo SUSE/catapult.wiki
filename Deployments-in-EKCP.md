@@ -8,9 +8,9 @@ bkindwscf will use as a context for your cluster `CLUSTER_NAME`, and will transl
 
 There are two ways to get the kubeconfig of a cluster already running in ekcp:
 
-- You can browse to the EKCP UI and retrieve the cluster Kubeconfig ( e.g. `http://<master_ip>:<master_port>/ui`). 
+You can browse to the EKCP UI and retrieve the cluster Kubeconfig ( e.g. `http://<master_ip>:<master_port>/ui`), retrieve it from the API...
 
-or run the `make recover` target, which retrieves the cluster data and recreates the cluster build folder:
+or just run the `make recover` target, which retrieves the cluster data and recreates the cluster build folder:
 
 ```
 $> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make recover 
