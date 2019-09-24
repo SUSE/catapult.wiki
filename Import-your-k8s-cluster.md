@@ -15,4 +15,4 @@ From now on you can call the other make targets regularly, by doing:
     $> CLUSTER_NAME=<your-cluster-name> make clean
     $> rm -rf build<your-cluster-name>
 
-*Note* Since bkindwscf doesn't know about the deployment of the cluster, you might need to delete it on your own.
+**Note** Since bkindwscf doesn't know about the deployment of the cluster, you might need to delete it on your own.
