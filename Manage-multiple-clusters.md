@@ -23,6 +23,6 @@ Destroy `test2`:
 
     $> [..] CLUSTER_NAME=test2 make clean
 
-Deploy a new ``test3` and run smoke test on it:
+Deploy a new `test3` and run smoke test on it:
 
     $> [..] CLUSTER_NAME=test3 make all smoke
