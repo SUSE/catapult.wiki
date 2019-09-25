@@ -17,7 +17,9 @@ $> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make recover
 ```
 ## Accessing to the cluster network
 
-See the [EKCP wiki page](https://github.com/mudler/ekcp/wiki/Access-to-cluster-network) about this topic. 
+See also the [EKCP wiki page](https://github.com/mudler/ekcp/wiki/Access-to-cluster-network) about this topic.
+
+For small scopes, you can create a shell in a new pod and exec into it. Refer to [running options](https://github.com/SUSE/bkindwscf/wiki/Running-options#cluster-terminal) in the wiki, bkindwscf has a make target for it.
 
 bkindwscf supports the socks5 method  out of the box, and implements two make targets to automatically set up  a tunnel to your cluster.
 
