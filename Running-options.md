@@ -57,3 +57,9 @@ Once the deployment of [SCF](https://github.com/SUSE/scf) succeeded, you can als
 You can also test upgrades, by just providing a new chart, regenerating the configs and triggering an helm upgrade:
 
     $> CHART_URL="xxx" DEFAULT_STACK=cflinuxfs3 make chart gen-config upgrade
+
+### Cluster terminal
+
+If you want to open up a terminal inside a pod running in the cluster, you can do:
+
+    $> [..] CLUSTER_NAME=test make terminal
