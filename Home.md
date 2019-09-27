@@ -1,6 +1,6 @@
 Welcome to the wiki!
 
-**bkindwscf** manages the deployment lifecycle of CAP in various Kubernetes backends. 
+**catapult** manages the deployment lifecycle of CAP in various Kubernetes backends. 
 
 # Description
 It aims to reproduce local environment in other platforms, mostly for development, demos and QA. Allows to control remote backends and replicate the deployments.

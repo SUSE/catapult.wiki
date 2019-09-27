@@ -3,7 +3,7 @@ The make targets can be executed separated, the only dependency is that some of 
 
  **Note on using other k8s deployments**
 
-_Apart from kind, one can deploy kubernetes on a different flavour/infrastructure. `bkindwscf` has support for few of them, and once a k8s connection is provided, the previous steps for deploying scf, stratos, tests can be reused. Eg:_
+_Apart from kind, one can deploy kubernetes on a different flavour/infrastructure. `catapult` has support for few of them, and once a k8s connection is provided, the previous steps for deploying scf, stratos, tests can be reused. Eg:_
 
     $> CLUSTER_NAME=yourcaasp4os make all-caasp4os smoke
 

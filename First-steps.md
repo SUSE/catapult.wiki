@@ -1,15 +1,15 @@
 
 Clone this repository locally:
 
-    $> git clone https://github.com/SUSE/bkindwscf
+    $> git clone https://github.com/SUSE/catapult
 
 We will try to have a deployment of [SCF](https://github.com/SUSE/scf) locally, by just using docker in our host machine.
 
-The following commands assumes to be run inside `bkindwscf/`. When you create a new cluster, by default a new ```build<clustername>/``` directory will be created inside, after the kubernetes cluster is up and ready.
+The following commands assumes to be run inside `catapult/`. When you create a new cluster, by default a new ```build<clustername>/``` directory will be created inside, after the kubernetes cluster is up and ready.
 
 Deploying [SCF](https://github.com/SUSE/scf) from the latest public chart is as simple as:
 
-    $> pushd bkindwscf
+    $> pushd catapult
     $> make all
 
 At the end of the process, you should be already logged in CloudFoundry and be able to `cf push`.

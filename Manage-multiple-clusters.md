@@ -11,9 +11,9 @@ If you want to easily change between different clusters' build folders, install 
 
 ## Examples
 
-Always in the bkindwscf folder:
+Always in the catapult folder:
 
-    $> pushd bkindwscf
+    $> pushd catapult
 
 Create a new cluster named `test1`:
 
