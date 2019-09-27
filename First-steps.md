@@ -1,4 +1,6 @@
 
+**ATTENTION** If you are running catapult locally, be sure to have met the [[Local requirements]].
+
 Clone this repository locally:
 
     $> git clone https://github.com/SUSE/catapult
