@@ -7,7 +7,7 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
     $> CLUSTER_NAME=yourgke make gke
 
-This target leverages github.com/SUSE/cap-terraform to deploy a GKE cluster
+This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform) to deploy a GKE cluster
 prepared for CAP. The cluster comes with Helm/Tiller installed, RBACs and
 a hostpath storageclass.
 
