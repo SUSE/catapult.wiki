@@ -1,4 +1,4 @@
-You can re-use an already running Kubernetes cluster in catapult, most of the make targets requires only a kubeconfig. 
+You can re-use an already running Kubernetes cluster in catapult, most of the make targets require only a kubeconfig. 
 
 Simply copy your kubeconfig into the build folder of the cluster:
 
@@ -15,6 +15,28 @@ As usual, if you want to do manual stuff, install `direnv`, and do
     $> direnv allow # loads all variables
 
 and then `kubectl`, `cf` and the like.
+
+For some of the targets though, a creation of a
+
+you need info that is outside of the cluster to be saved in a configmap, for catapult to work. You would need to run:
+
+# Create k8s configmap
+    PUBLIC_IP=<public ip of the cluster>
+    ROOTFS=overlay-xfs
+    NFS_SERVER_IP=<as the tin says>
+    NFS_PATH=<same>
+    DOMAIN="$PUBLIC_IP".<nip.io, or the like>
+
+    if ! kubectl get configmap -n kube-system 2>/dev/null | grep -qi cap-values; then
+        kubectl create configmap -n kube-system cap-values \
+                --from-literal=public-ip="${PUBLIC_IP}" \
+                --from-literal=domain="${DOMAIN}" \
+                --from-literal=garden-rootfs-driver="${ROOTFS}" \
+                --from-literal=nfs-server-ip="${NFS_SERVER_IP}" \
+                --from-literal=nfs-path="${NFS_PATH}" \
+                --from-literal=platform=custom
+    fi
+
 
 ## Deleting the setup
 
