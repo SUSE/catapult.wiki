@@ -16,9 +16,7 @@ As usual, if you want to do manual stuff, install `direnv`, and do
 
 and then `kubectl`, `cf` and the like.
 
-For some of the targets though, a creation of a
-
-you need info that is outside of the cluster to be saved in a configmap, for catapult to work. You would need to run:
+For some of the targets though, you need info that is outside of the cluster to be saved in a configmap. You would need to run:
 
     # Create k8s configmap
     PUBLIC_IP=<public ip of the cluster>
