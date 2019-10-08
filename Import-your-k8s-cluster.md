@@ -20,7 +20,7 @@ For some of the targets though, a creation of a
 
 you need info that is outside of the cluster to be saved in a configmap, for catapult to work. You would need to run:
 
-# Create k8s configmap
+    # Create k8s configmap
     PUBLIC_IP=<public ip of the cluster>
     ROOTFS=overlay-xfs
     NFS_SERVER_IP=<as the tin says>
