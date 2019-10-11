@@ -1,6 +1,6 @@
 catapult supports [ekcp](https://github.com/mudler/ekcp) out of the box. If you are looking for how to deploy EKCP have a look at [Deployment setups](https://github.com/mudler/ekcp/wiki/Deployment-setups).
 
-Once you have an EKCP host, the only thing needed to consume the API is to configure the `EKCP_HOST` environment variable to point to your master ip (e.g. `EKCP_HOST=<master_ip>:<master_port>`). All the `kind` make target will now point to the remote clusters allocated by EKCP.
+Once you have an EKCP host, the only thing needed to consume the API is to configure the `EKCP_HOST` environment variable to point to your master ip (e.g. `EKCP_HOST=<master_ip>:<master_port>`) and specify `BACKEND=ekcp`. All the make target will now point to the remote clusters allocated by EKCP.
 
 catapult will use as a context for your cluster `CLUSTER_NAME`, and will translate all destroy/create cluster commands to api calls.
 
@@ -13,7 +13,7 @@ You can browse to the EKCP UI and retrieve the cluster Kubeconfig ( e.g. `http:/
 or just run the `make recover` target, which retrieves the cluster data and recreates the cluster build folder:
 
 ```
-$> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make recover 
+$> BACKEND=ekcp CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make recover 
 ```
 ## Accessing to the cluster network
 
@@ -28,7 +28,7 @@ Always with catapult, in another terminal run:
 
 
 ```
-$> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make ingress-forward
+$> CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> BACKEND=ekcp make module-extra-ingress-forward
 ```
 
 This command will bind the local port `2224` to the service running on the kube cluster, don't forget to kill it manually when you are done.
@@ -38,28 +38,28 @@ To access to the cluster services, now you can set `https_proxy=socks5://127.0.0
 If the proxy pod is not present, you can deploy it inside the cluster with catapult:
 
 ```
-$>  [..] CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> make ingress
+$>  [..] CLUSTER_NAME=test EKCP_HOST=<master_ip>:<master_port> BACKEND=ekcp make module-extra-ingress
 ```
 
 Now if you want to login and push an app to your cluster, set `EKCP_PROXY=1` on front of your commands:
 
 ```
-$> [..]  EKCP_PROXY=1 EKCP_HOST=<master_ip>:<master_port> make login sample
+$> [..]  EKCP_PROXY=1 EKCP_HOST=<master_ip>:<master_port> BACKEND=ekcp make scf-login sample
 ```
 
 ## Examples
 
 Destroying a remote cluster named "test"
 
-    $> [..] CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make clean
+    $> [..] BACKEND=ekcp CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make clean
 
 
 Creating a remote cluster named "test" (and removing the old one)
 
-    $> [..] CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make kind
+    $> [..] BACKEND=ekcp CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make up
 
 
 Destroying (even if wasn't created in your box) a remote cluster named "test"
 
-    $> [..] CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make force-clean
+    $> [..] BACKEND=ekcp CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make force-clean
 
