@@ -5,8 +5,7 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
 ## Getting a GKE cluster configured for CAP
 
-    $> CLUSTER_NAME=yourgke GKE_CRED_JSON=<cred json file>
- make gke
+    $> BACKEND=gke GKE_CRED_JSON=<cred json file> make gke
 
 This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform) to deploy a GKE cluster
 prepared for CAP. The cluster comes with Helm/Tiller installed, RBACs and
@@ -22,11 +21,11 @@ Needs aws credentials present (normally at `~/.aws/credentials`).
 Since the infrastructure is living on GKE, instead of deleting the
 corresponding `build` folder, please run:
 
-    $> CLUSTER_NAME=yourgke GKE_CRED_JSON=<cred json file> make clean-gke
+    $> BACKEND=gke GKE_CRED_JSON=<cred json file> make clean
 
 
 ## Deploying GKE and CAP on top
 
 Same procedure, but call:
 
-    $> CLUSTER_NAME=yourgke GKE_CRED_JSON=<cred json file> make all-gke
+    $> BACKEND=gke GKE_CRED_JSON=<cred json file> make all
