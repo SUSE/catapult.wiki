@@ -5,14 +5,14 @@ The make targets can be executed separated, the only dependency is that some of 
 
 _Apart from kind, one can deploy kubernetes on a different flavour/infrastructure. `catapult` has support for few of them, and once a k8s connection is provided, the previous steps for deploying scf, stratos, tests can be reused. Eg:_
 
-    $> BACKEND=caasp4os CLUSTER_NAME=yourcaasp4os make all smoke
+    $> BACKEND=caasp4os CLUSTER_NAME=yourcaasp4os make all tests-smoke
 
 
 ### Create a k8s cluster with kind
 
     $> make kind
 
-The kubeconfig will be available under ```build/kubeconfig```.
+The kubeconfig will be available under ```buildkind/kubeconfig```.
 
 ### Start a cluster
 
