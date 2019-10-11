@@ -54,7 +54,7 @@ Destroying a remote cluster named "test"
     $> [..] BACKEND=ekcp CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make clean
 
 
-Creating a remote cluster named "test" (and removing the old one)
+Creating a remote cluster named "test"
 
     $> [..] BACKEND=ekcp CLUSTER_NAME=test EKCP_HOST=127.0.0.1:8030 make up
 
