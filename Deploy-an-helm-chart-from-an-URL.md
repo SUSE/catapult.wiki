@@ -8,8 +8,8 @@ You can use `CHART_URL` to specify a chart URL, or a local archive (zip and tgz 
  
     $> CHART_URL="https://s3.amazonaws.com/xxx.zip" make all
     ...
-    $> CHART_URL="https://s3.amazonaws.com/xxx.tgz" make chart
+    $> CHART_URL="https://s3.amazonaws.com/xxx.tgz" make scf-chart
     ...
-    $> CHART_URL="/tmp/mychart.tgz" make chart
+    $> CHART_URL="/tmp/mychart.tgz" make scf-chart
     ...
-    $> CHART_URL="/tmp/mychart.zip" make chart
+    $> CHART_URL="/tmp/mychart.zip" make scf-chart
