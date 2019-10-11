@@ -5,7 +5,7 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
 ## Getting a CaaSP4 on Openstack configured for CAP
 
-    $> CLUSTER_NAME=yourcaasp4os make caasp4os
+    $> BACKEND=caasp4os make caasp4os
 
 This target gives you a CaaSP4 cluster, plus added NFS server, on Openstack. It
 also configures the cluster for CAP.
@@ -24,7 +24,7 @@ Adds an ssh key to ssh-agent if not present, and injects it into the machines.
 Since the infrastructure is living on Openstack, instead of deleting the
 corresponding `build` folder, please run:
 
-    $> CLUSTER_NAME=yourcaasp4os make clean-caasp4os
+    $> BACKEND=caasp4os make clean
 
 which first destroys the k8s storageclass (allowing a shared NFS server to
 dispose of the shares) and then destroys the infrastructure on Openstack with
@@ -34,4 +34,4 @@ Terraform.
 
 Same procedure, but call:
 
-    $> CLUSTER_NAME=yourcaasp4os make all-caasp4os
+    $> BACKEND=caasp4os make all
