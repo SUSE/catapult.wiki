@@ -7,7 +7,7 @@ Simply copy your kubeconfig into the build folder of the cluster:
 
 From now on you can call the other make targets regularly, by doing:
 
-    $> CLUSTER_NAME=<your-cluster-name> make foo
+    $> CLUSTER_NAME=<your-cluster-name> BACKEND=<yourbackend> make foo
 
 As usual, if you want to do manual stuff, install `direnv`, and do
 
@@ -38,7 +38,7 @@ For some of the targets though, you need info that is outside of the cluster to 
 
 ## Deleting the setup
 
-    $> CLUSTER_NAME=<your-cluster-name> make clean
+    $> CLUSTER_NAME=<your-cluster-name> BACKEND=<yourbackend> make clean
     $> rm -rf build<your-cluster-name>
 
 **Note** Since catapult doesn't know about the deployment of the cluster, you might need to delete it on your own.
