@@ -18,7 +18,7 @@ At the end of the process, you should be already logged in CloudFoundry and be a
 
 In any case, you can login:
 
-    $> [..] make login
+    $> [..] make scf-login
 
 or source the envrc if you want to interact with your cluster manually (e.g. running `kubectl` commands):
 
