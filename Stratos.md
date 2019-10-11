@@ -9,4 +9,4 @@ You can run the ```stratos``` target separately after deployment or either appen
 
 As expected, one can do:
 
-    $> [..] make [...] clean-stratos
+    $> [..] make [...] stratos-clean
