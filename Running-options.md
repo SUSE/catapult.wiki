@@ -5,7 +5,7 @@ The make targets can be executed separated, the only dependency is that some of 
 
 _Apart from kind, one can deploy kubernetes on a different flavour/infrastructure. `catapult` has support for few of them, and once a k8s connection is provided, the previous steps for deploying scf, stratos, tests can be reused. Eg:_
 
-    $> CLUSTER_NAME=yourcaasp4os make all-caasp4os smoke
+    $> BACKEND=caasp4os CLUSTER_NAME=yourcaasp4os make all smoke
 
 
 ### Create a k8s cluster with kind
@@ -38,28 +38,28 @@ To recover a kubeconfig from a previous deployment:
 
 You might want to tweak the values file after a deployment, to experiment e.g. different env variables or upgrade from another chart.
 
-To accomplish that, after you have a deployment running, edit the file ```build/scf-config-values.yaml``` and run ```make upgrade``` with the same options.
+To accomplish that, after you have a deployment running, edit the file ```build/scf-config-values.yaml``` and run ```make scf-upgrade``` with the same options.
 
 ### Overriding a default stack
 
 You can specify a default stack with ```DEFAULT_STACK```. e.g. to set a different default with an already existing deployment. You can just do:
 
-    $> DEFAULT_STACK=cflinuxfs3 make gen-config upgrade
+    $> DEFAULT_STACK=cflinuxfs3 make scf-gen-config scf-upgrade
 
 ### Login in
 
 Once the deployment of [SCF](https://github.com/SUSE/scf) succeeded, you can also manually login to your cluster if needed:
 
-    $> make login
+    $> make scf-login
 
 ### Upgrading from a new chart
 
 You can also test upgrades, by just providing a new chart, regenerating the configs and triggering an helm upgrade:
 
-    $> CHART_URL="xxx" DEFAULT_STACK=cflinuxfs3 make chart gen-config upgrade
+    $> CHART_URL="xxx" DEFAULT_STACK=cflinuxfs3 make scf-chart scf-gen-config scf-upgrade
 
 ### Cluster terminal
 
 If you want to open up a terminal inside a pod running in the cluster, you can do:
 
-    $> [..] CLUSTER_NAME=test make terminal
+    $> [..] CLUSTER_NAME=test make module-extra-terminal
