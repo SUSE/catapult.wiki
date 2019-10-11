@@ -28,4 +28,4 @@ You need to specify `DOCKER_REGISTRY`,`DOCKER_ORG`,`DOCKER_USERNAME` and `DOCKER
 
     $> KIND_APIVERSION=kind.sigs.k8s.io/v1alpha3 \
        KIND_VERSION=v0.4.0 \
-       make kind setup eirini-release
+       make kind module-experimental-eirini_release
