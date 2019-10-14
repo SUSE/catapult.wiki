@@ -31,6 +31,7 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 * [[Minikube]]
 * [[Caasp]]
 * [[GKE]]
+* [[EKS]]
 * [[Deployments in EKCP]]
 * [[Import your k8s cluster]]
 * [[Experimental deployments]]
