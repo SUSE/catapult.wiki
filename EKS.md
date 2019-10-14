@@ -29,18 +29,26 @@ Since cap-terraform gives us so far a cluster with storageclass named `gp2`, one
 
 1. Deploy an eks cluster:
 
+```
     $> BACKEND=eks make eks
+```
 
 2. Get the charts and the `scf-config-values.yaml` file:
 
+```
     $> BACKEND=eks make scf-chart scf-gen-config
+```
 
 3. Manually change the storageclass name from `persistent` to `gp2` in `buildeks/scf-config-values.yaml`
 
 4. Install scf
 
+```
     $> BACKEND=eks make scf-deploy
+```
 
 5. Since Ingress/domain of the EKS cluster is not set up, work within the cluster by creating a pod containing `catapult`, and getting into it:
 
+```
     $> BACKEND=eks make terminal
+```
