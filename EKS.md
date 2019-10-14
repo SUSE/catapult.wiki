@@ -50,8 +50,4 @@ Since cap-terraform gives us so far a cluster with storageclass named `gp2`, one
     $> BACKEND=eks make scf-deploy
 ```
 
-5. Since Ingress/domain of the EKS cluster is not set up, work within the cluster by creating a pod containing `catapult`, and getting into it:
-
-```
-    $> BACKEND=eks make terminal
-```
+5. Since Ingress/domain of the EKS cluster is not set up, [work within the cluster by creating a pod containing `catapult`, and getting into it](https://github.com/SUSE/catapult/wiki/Running-options#cluster-terminal).
