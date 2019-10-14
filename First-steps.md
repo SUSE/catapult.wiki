@@ -22,10 +22,14 @@ In any case, you can login:
 
 or source the envrc if you want to interact with your cluster manually (e.g. running `kubectl` commands):
 
-    $> source buildkind/.envrc
-    or
-    $> source build<clustername>/.envrc
+    $> pushd build<clustername>
+    $> .envrc
     $> kubectl get pods ...
+
+which by default, is named `kind` so it will be: 
+
+    $> pushd buildkind
+    $> source .envrc
 
 Your kubeconfig will be in `buildkind/kubeconfig`. You can also install `direnv`, and the `.envrc` will get loaded automatically when you enter the build dir, and unloaded when you exit.
 
