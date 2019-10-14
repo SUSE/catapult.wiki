@@ -36,9 +36,9 @@ To recover a kubeconfig from a previous deployment:
 
 ### Upgrading a deployment
 
-You might want to tweak the values file after a deployment, to experiment e.g. different env variables or upgrade from another chart.
+You might want to tweak the values file after a deployment, to experiment e.g. different env variables or upgrade from another chart. You can do:
 
-To accomplish that, after you have a deployment running, edit the file ```build/scf-config-values.yaml``` and run ```make scf-upgrade``` with the same options.
+    $> CHART_URL="xxx" DEFAULT_STACK=cflinuxfs3 make scf-chart scf-gen-config scf-upgrade
 
 ### Overriding a default stack
 
@@ -51,12 +51,6 @@ You can specify a default stack with ```DEFAULT_STACK```. e.g. to set a differen
 Once the deployment of [SCF](https://github.com/SUSE/scf) succeeded, you can also manually login to your cluster if needed:
 
     $> make scf-login
-
-### Upgrading from a new chart
-
-You can also test upgrades, by just providing a new chart, regenerating the configs and triggering an helm upgrade:
-
-    $> CHART_URL="xxx" DEFAULT_STACK=cflinuxfs3 make scf-chart scf-gen-config scf-upgrade
 
 ### Cluster terminal
 
