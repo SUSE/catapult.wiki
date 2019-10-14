@@ -11,10 +11,9 @@ This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform) to 
 prepared for CAP. The cluster comes with Helm/Tiller installed, RBACs and
 a hostpath storageclass.
 
-The target downloads all needed aws binaries and authenticator plugins and
-sets them up in buildir/*.
+The target downloads all needed gcloud binaries and sets them up in buildir/*.
 
-Needs aws credentials present (normally at `~/.aws/credentials`).
+Needs a json file with gcloud credentials present, passed with GKE_CRED_JSON=<cred json file>.
 
 ## Destroying the deployment of GKE
 
