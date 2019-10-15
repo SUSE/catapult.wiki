@@ -1,7 +1,7 @@
-# :construction: WORK IN PROGRESS at add-eks-v2 branch
-
 
 # EKS
+
+**Note**: :construction: _manual steps required!_
 
 If you are running the make targets locally, be sure to have met the [[Local requirements]].
 
