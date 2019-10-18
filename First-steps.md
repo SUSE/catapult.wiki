@@ -15,7 +15,7 @@ At the end of the process you will have SCF installed. Now we can log into Cloud
 
     $> make scf-login
 
-or source the envrc if you want to interact with your cluster manually (e.g. running `kubectl` commands):
+or source the envrc, which contains the env vars needed for kubectl, helm, cfcli etc, if you want to interact with your cluster manually (e.g. running `kubectl` commands):
 
     $> pushd buildkind
     $> source .envrc
