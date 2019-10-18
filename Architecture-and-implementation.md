@@ -78,7 +78,7 @@ Deleting the scf deployment returns us to the state of getting a k8s backend, al
 
 ## Implementation of states themselves
 
-![scf state diagram](https://github.com/SUSE/catapult/blob/master/contrib/assets/scf_states.png)
+![scf state diagram](https://github.com/SUSE/catapult/blob/master/contrib/assets/scf_states.png =-2x)
 
 ## APIs
 
