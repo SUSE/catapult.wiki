@@ -1,5 +1,3 @@
-# Deploying a helm chart from URL
-
 By default, the latest available (publicly) SCF chart is picked up automatically for you.
 
 You can use `CHART_URL` to specify a chart URL, or a local archive (zip and tgz are supported).
