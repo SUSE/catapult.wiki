@@ -76,9 +76,35 @@ buildkind/
 ```
 Deleting the scf deployment returns us to the state of getting a k8s backend, allowing us to reuse it.
 
-## Implementation of states themselves
+### Implementation of complex states
+
+Some states are complex enough that is useful to cut them into chunks; following the same implementation as the overall project, a Makefile with targets as state transitions. For example, the scf state:
 
 <img src="https://github.com/SUSE/catapult/blob/master/contrib/assets/scf_states.png" alt="scf state diagram" width=50%/>
+
+Here we do:
+
+- `SCF_CHART=<url_or_file> make scf-chart` procures us with a chart and extracts it
+
+- ```
+   DOCKER_*=<docker_registry_creds> \
+   ENABLE_EIRINI<true/false> \
+   DEFAULT_STACK=<sle15,etc> \
+   SCF_OPERATOR=<true/false> \
+   DOCKER_*=<docker_registry_creds> \
+   make scf-gen-config
+  ```
+  generates `scf-config-values.yaml` with the needed options
+
+- ```ENABLE_EIRINI<true/false> \
+   EMBEDDED_UAA=<true/false>
+   SCF_OPERATOR=<true/false> \
+   OPERATOR_CHART_URL=<url> \
+   make scf-install
+  ```
+  calls `helm install` and installs scf
+
+- `make scf-login` logs into scf with cfcli
 
 ## APIs
 
