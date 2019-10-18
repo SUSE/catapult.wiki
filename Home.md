@@ -28,7 +28,7 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 
 * [[Local requirements]]
 * [[Manage multiple clusters]]
-* [[Deploy a helm chart from an URL]]
+* [[Deploy a helm chart from a URL]]
 * [[Experimental deployments]]
 
 ## Backends
