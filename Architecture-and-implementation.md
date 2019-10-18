@@ -7,8 +7,8 @@ This is achieved by:
 - Run entirely locally. Allows usage for development of SCF, and iterating development on catapult itself.
 - Non-interactive interface that can be used as basis for automation (eg, a pipeline)
 - Defined persistent states. The state of the system is represented by the files inside of the `build<CLUSTER_NAME> folder`, and not ephemeral. *Eg: sharing that folder between colleages shares the complete system*.
-- Idempotent state transitions. Running the same command should net you with an equivalent state, and not break the cluster. Allows for easy reusing of states, as one can always be sure of the current state. *eg: being able to call make scf-clean to get a clean slate to deploy scf again*.
-- Conscious separation of public and private API: public API is not bound to change and useful for automation such as pipelines, and private API allows for adding functionality seamlessly.
+- Idempotent state transitions. Running the same command should net you with an equivalent state, and not break the cluster. Allows for easy reusing of states, as one can always be sure of the current state. *eg: being able to call make scf-clean to get a clean slate, or being able to run scf-gen-config as much as needed, giving you the same scf-config-values*.
+- Conscious separation of public and private API: public API is not bound to change and useful for automation such as pipelines, and private API allows for expanding functionality seamlessly in the background.
 - Deferring decision taking until the last possible moment, to reduce complexity by not depending on pre-existing conditions *eg: deploying a k8s backend doesn't need information about scf or stratos, and should work separately*.
 - Leverage existing solutions to deploy k8s and scf such as [cap-terraform](https://github.com/SUSE/cap-terraform) and [ekcp](https://github.com/mudler/ekcp).
 
