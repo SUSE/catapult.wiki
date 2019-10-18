@@ -1,4 +1,4 @@
-# Deploying an helm chart from URL
+# Deploying a helm chart from URL
 
 By default, the latest available (publicly) SCF chart is picked up automatically for you.
 
