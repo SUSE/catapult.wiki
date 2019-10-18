@@ -32,6 +32,15 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 * [[Experimental deployments]]
 
 ## Backends
+
+The default backend is `kind`. For all backends, one can do:
+
+    $> BACKEND=caasp4os make k8s
+    $> BACKEND=caasp4os make all
+    $> BACKEND=caasp4os make clean
+
+For specifics, see:
+
 * [[Minikube]]
 * [[Caasp]]
 * [[GKE]]
