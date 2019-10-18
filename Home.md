@@ -35,9 +35,9 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 
 The default backend is `kind`. For all backends, one can do:
 
-    $> BACKEND=caasp4os make k8s
-    $> BACKEND=caasp4os make all
-    $> BACKEND=caasp4os make clean
+    $> BACKEND=<backend name> make k8s
+    $> BACKEND=<backend name> make all
+    $> BACKEND=<backend name> make clean
 
 For specifics, see:
 
