@@ -45,5 +45,5 @@ For specifics, see:
 * [[Caasp]]
 * [[GKE]]
 * [[EKS]]
-* [[Deployments in EKCP]]
-* [[Import your k8s cluster]]
+* [[EKCP]]
+* [[imported]]
