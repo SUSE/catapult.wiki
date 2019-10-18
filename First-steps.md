@@ -5,9 +5,7 @@ Clone this repository locally:
 
     $> git clone https://github.com/SUSE/catapult && cd catapult
 
-We will try to have a deployment of [SCF](https://github.com/SUSE/scf) locally, by just using docker in our host machine.
-
-Catapult creates a Kubernetes cluster. By default it uses [kind](https://github.com/kubernetes-sigs/kind). When you create a new cluster, a new directory `build<clustername>/` (in our case `buildkind`) will be created inside, after the kubernetes cluster is up and ready.
+We will spawn a deployment of [SCF](https://github.com/SUSE/scf) locally, by spawning also a local Kubernetes cluster with docker: by default catapult uses [kind](https://github.com/kubernetes-sigs/kind). When you create a new cluster, a new directory `build<clustername>/` (in our case `buildkind`) will be created inside, after the kubernetes cluster is up and ready.
 
 Deploying [SCF](https://github.com/SUSE/scf) from the latest public chart is as simple as:
 
