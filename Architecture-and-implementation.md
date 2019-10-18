@@ -114,7 +114,7 @@ It is safe to assume this API will not change.
 
 #### Private API
 
-Each folder (eg: backends, modules/{scf,stratos,tests,extra,experiments}) has it's own Makefile, where additional targets are added. They can be run with `catapult $ make private <module_path> <private target>`.
+Each folder (eg: backends, modules/{scf,stratos,tests,extra,experiments}) has it's own Makefile, where additional targets are added. They can be run with `make private <module_path> <private target>`.
 
 ### Unit and integration tests
 
