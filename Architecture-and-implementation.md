@@ -44,7 +44,19 @@ Achieving the first state gives us a buildir, a kubeconfig of a cluster prepared
 $> make scf scf-login
 (…)
 $> tree -L 1 builkind/
-TODO
+buildkind/
+├── bin
+├── .cf                          (new)
+├── chart                        (new)
+├── .envrc
+├── .helm
+├── helm                         (new)
+├── kind-config.yaml
+├── kube                         (new)
+├── kubeconfig
+├── kube-ready-state-check.sh    (new)
+├── scf-config-values.yaml       (new)
+└── storageclass.yaml
 ```
 
 We have now deployed scf and logged into it; which gives us the extracted scf chart at helm/ and kube/, the scf-config-values.yaml, and the cfcli and .cf home.
@@ -53,9 +65,15 @@ We have now deployed scf and logged into it; which gives us the extracted scf ch
 $> make scf-clean
 (…)
 $> tree -L 1 builkind/
-TODO
+buildkind/
+├── bin
+├── .envrc
+├── .helm
+├── kind-config.yaml
+├── kubeconfig
+├── kube-ready-state-check.sh
+└── storageclass.yaml
 ```
-
 Deleting the scf deployment returns us to the state of getting a k8s backend, allowing us to reuse it.
 
 ### APIs
