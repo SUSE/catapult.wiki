@@ -11,9 +11,7 @@ Deploying [SCF](https://github.com/SUSE/scf) from the latest public chart is as 
 
     $> make all
 
-At the end of the process, you should be already logged in CloudFoundry and be able to `cf push`.
-
-In any case, you can login:
+At the end of the process you will have SCF installed. Now we can log into CloudFoundry to be able to `cf push`:
 
     $> make scf-login
 
