@@ -76,7 +76,11 @@ buildkind/
 ```
 Deleting the scf deployment returns us to the state of getting a k8s backend, allowing us to reuse it.
 
-### APIs
+## Implementation of states themselves
+
+![scf state diagram](https://github.com/SUSE/catapult/blob/master/contrib/assets/scf_states.png)
+
+## APIs
 
 #### Public API: `make ^TAB`
 
