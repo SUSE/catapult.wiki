@@ -14,7 +14,6 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 
 * [[First steps]]
 * [[Run in Docker]]
-* [[Stratos]]
 
 ## Advanced topics!
 
@@ -23,6 +22,7 @@ It can be used in a CI, and allows deployment of CAP in other platform as well (
 * [[Build and run SCF]]
 * [[Build stemcells]]
 * [[Architecture and implementation]]
+* [[Stratos]]
 
 # Deployment setups
 
