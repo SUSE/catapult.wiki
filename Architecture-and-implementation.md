@@ -71,7 +71,6 @@ buildkind/
 ├── .helm
 ├── kind-config.yaml
 ├── kubeconfig
-├── kube-ready-state-check.sh
 └── storageclass.yaml
 ```
 Deleting the scf deployment returns us to the state of getting a k8s backend, allowing us to reuse it.
