@@ -21,4 +21,4 @@ To teardown:
 
     $> docker run -v /var/run/docker.sock:/var/run/docker.sock --rm -ti splatform/catapult:latest force-clean
 
-You can provide the same options as running it locally, but you have to pass the environment variables with ```-e``` prefixed.  e.g. ``` docker run -e CHART_URL=xxx -v /var/run/docker.sock:/var/run/docker.sock --rm -ti splatform/catapult:latest kind docker-kubeconfig chart gen-config setup scf```
+You can provide the same options as running it locally, but you have to pass the environment variables with ```-e``` prefixed.  e.g. ``` docker run -e CHART_URL=xxx -v /var/run/docker.sock:/var/run/docker.sock --rm -ti splatform/catapult:latest k8s scf```
