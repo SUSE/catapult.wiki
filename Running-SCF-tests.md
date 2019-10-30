@@ -7,29 +7,32 @@ You can also run smoke and cats tests against an already running cluster with SC
 
 ### SCF smokes
 
-    $> [..] CLUSTER_NAME=scf make tests-smoke-scf
+    $> [..] make tests-smoke-scf
 
 ### Cats
 
-    $> [..] CLUSTER_NAME=scf make tests-kubecats
+    $> [..] make tests-kubecats
 
 ### Smokes
 
-    $> [..] CLUSTER_NAME=scf make tests-smoke-kube
+    $> [..] make tests-smoke-kube
 
 ### BRATs
 
-    $> [..] BRATS_BUILDPACK=nodejs BRATS_BUILDPACK_URL=https://...zip BRATS_BUILDPACK_VERSION=1.11 CLUSTER_NAME=scf make tests-brats
+    $> [..] BRATS_BUILDPACK=nodejs \
+            BRATS_BUILDPACK_URL=https://...zip \
+            BRATS_BUILDPACK_VERSION=1.11 \
+            make tests-brats
 
 ## Locally
 
 ### Smoke
 
-    $> [..] CLUSTER_NAME=test make tests-smoke
+    $> [..] make tests-smoke
 
 ### CATs
 
-    $> [..] CLUSTER_NAME=test make tests-cats
+    $> [..] make tests-cats
 
 
 If what you really want is just running tests, you can also chain the make target ( *e.g.* ```make all tests-smoke tests-cats```).
