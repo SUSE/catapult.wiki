@@ -56,4 +56,4 @@ Once the deployment of [SCF](https://github.com/SUSE/scf) succeeded, you can als
 
 If you want to open up a terminal inside a pod running in the cluster, you can do:
 
-    $> [..] CLUSTER_NAME=test make module-extra-terminal
+    $> [..] make module-extra-terminal
