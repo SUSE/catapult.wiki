@@ -4,8 +4,6 @@ If you run the project locally, you need to be sure to have those software insta
 
 **Requirements:**
 
-
-* Helm (>2.12, https://github.com/helm/helm/issues/5054)
 * Kubectl
 * cf-cli (for logging and running smoke tests)
 * Docker running on the host
@@ -16,10 +14,6 @@ If you run the project locally, you need to be sure to have those software insta
 * On MACOSX, you will need GNU versions of coreutils, awk (as gawk), sed, etc
 
 ### Get deps:
-
-#### Helm
-
-    $> curl -L https://git.io/get_helm.sh | sudo bash
 
 #### Kubectl
 
