@@ -6,7 +6,7 @@ which by passing the env var `MINIKUBE_RUNTIME`, with either `docker`,
 
 You can obtain a minikube cluster with:
 
-    $> [..] BACKEND=minikube make minikube
+    $> [..] BACKEND=minikube make k8s
 
 You can deploy SUSE Cloud Foundry on top with:
 
