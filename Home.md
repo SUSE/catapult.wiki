@@ -7,8 +7,7 @@ It aims to reproduce local environment in other platforms, mostly for developmen
  
 Uses kind (or caasp, minikube, GKE...) to spin up a local kubernetes cluster from your Docker host with SCF, and comes also with a docker image to handle oneline deployments.
 
-It can be used in a CI, and allows deployment of CAP in other platform as well (caasp,  minikube).
-
+Given that it has defined states and is non-interactive, it's well suited in a CI.
 
 # Cookbook
 
