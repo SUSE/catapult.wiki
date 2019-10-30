@@ -10,7 +10,9 @@ If you are running the make targets locally, be sure to have met the [[Local req
 This target gives you a CaaSP4 cluster, plus added NFS server, on Openstack. It
 also configures the cluster for CAP.
 
-It creates a docker skuba punctured image with the CaaSP4 product. With it, it
+It creates a docker skuba punctured image with the CaaSP4 product: certain paths are mounted as volumes so the container can access the host, the host env is passed for ssh-agent, and /etc/passwd is passed so the container can seamlessly create files in the host.
+
+With it, it
 spawns the Openstack infrastructure by Terraform, bootstraps the cluster with
 skuba (the CaaSP4 cli), and configures and prepares the cluster for cap by
 adding correct RBACs, storageclasses, etc. It will build the skuba docker image
