@@ -4,7 +4,7 @@ cri-o. By default you will get docker as container runtime, but you can select
 which by passing the env var `MINIKUBE_RUNTIME`, with either `docker`,
 `containerd` or `cri-o`.
 
-You can obtain a minikube cluster with:
+As usual, you can obtain a minikube cluster with:
 
     $> [..] BACKEND=minikube make k8s
 
