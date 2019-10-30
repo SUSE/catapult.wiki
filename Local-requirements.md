@@ -12,6 +12,7 @@ If you run the project locally, you need to be sure to have those software insta
 * Go (only to run smoke and cats tests)
 * wget
 * jq
+* yq (for config.json et al)
 * On MACOSX, you will need GNU versions of coreutils, awk (as gawk), sed, etc
 
 ### Get deps:
