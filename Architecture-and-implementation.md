@@ -118,4 +118,4 @@ Each folder (eg: backends, modules/{scf,stratos,tests,extra,experiments}) has it
 
 ### Unit and integration tests
 
-Catapult has it's own unit and integration tests, run by `make catapult-test`. They use [shunit2](https://github.com/kward/shunit2/).
+Catapult has it's own unit and integration tests, run by `make catapult-test`. They use [shunit2](https://github.com/kward/shunit2/). Running `make catapult-test` runs also `make catapult-lint`, which lints for shell and yaml errors.
