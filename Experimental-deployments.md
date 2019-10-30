@@ -1,7 +1,7 @@
 
 ### Deploying with Diego
 
-**Note**: Kind/EKCP usage - Check swapaccounting is set into the nodes which are running kind!
+**Note**: Kind/EKCP usage - Make sure that the host has swapaccounting enabled
 
 You need to disable eirini with: ```ENABLE_EIRINI=false```
 
@@ -10,7 +10,7 @@ You need to disable eirini with: ```ENABLE_EIRINI=false```
 ### Deploying SCFv3 (with cf-operator)
 
 Setting `SCF_OPERATOR=true` enables SCFv3 deployment.
-You can also tweak the CHART_URL to point to a specific chart, it defaults to latest from `v3-develop` branch in the SCF repository.
+You can also tweak the SCF_CHART to point to a specific chart, it defaults to latest from `v3-develop` branch in the SCF repository.
 
     $> [...] SCF_OPERATOR=true make all
 
