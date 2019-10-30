@@ -24,4 +24,4 @@ To start or stop the deployment, maybe because you are using a laptop, or don't 
 
 or
 
-    $> [..] BACKEND=minikube make stop
+    $> [..] BACKEND=minikube make start
