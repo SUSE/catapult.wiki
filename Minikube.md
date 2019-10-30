@@ -16,3 +16,12 @@ And delete your minikube VM with:
 
     $> [..] BACKEND=minikube make clean
 
+## Start and stop
+
+To start or stop the deployment, maybe because you are using a laptop, or don't want it to consume resources, do:
+
+    $> [..] BACKEND=minikube make stop
+
+or
+
+    $> [..] BACKEND=minikube make stop
