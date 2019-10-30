@@ -14,4 +14,4 @@ As expected, one can do:
 ### Upgrading the Stratos console
 
 
-    $> [..] STRATOS_CHART=<url or abs path to .zip or .tgz chart> make [...] scf-chart scf-gen-config stratos-upgrade
+    $> [..] STRATOS_CHART=<url_or_path> make scf-chart scf-gen-config stratos-upgrade
