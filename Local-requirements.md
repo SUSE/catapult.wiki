@@ -6,12 +6,14 @@ If you run the project locally, you need to be sure to have those software insta
 
 * Kubectl
 * cf-cli (for logging and running smoke tests)
-* Docker (for the kind backend, the default backend)
+* Docker (for the kind backend, which is the default)
 * Go (only to run smoke and cats tests)
 * wget
 * jq
 * yq (for config.json et al)
 * On MACOSX, you will need GNU versions of coreutils, awk (as gawk), sed, etc
+
+For the non-default backends you may need different bits and pieces. Eg: caasp4os needs access to an openstack deployment, and docker locally. EKCP needs an EKCP host. Minikube needs a KVM domain, etc.
 
 ### Get deps:
 
