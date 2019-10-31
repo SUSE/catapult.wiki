@@ -6,7 +6,7 @@ If you run the project locally, you need to be sure to have those software insta
 
 * Kubectl
 * cf-cli (for logging and running smoke tests)
-* Docker running on the host
+* Docker (for the kind backend, the default backend)
 * Go (only to run smoke and cats tests)
 * wget
 * jq
