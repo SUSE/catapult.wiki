@@ -11,6 +11,7 @@ If you run the project locally, you need to be sure to have those software insta
 * wget
 * jq
 * yq (for config.json et al)
+* Helm (if from system, needs to be >2.12, https://github.com/helm/helm/issues/5054 - otherwise a pinned version will be downloaded automatically if not present)
 * On MACOSX, you will need GNU versions of coreutils, awk (as gawk), sed, etc
 
 For the non-default backends you may need different bits and pieces. Eg: caasp4os needs access to an openstack deployment, and docker locally. EKCP needs an EKCP host. Minikube needs a KVM domain, etc. See their respective docs.
