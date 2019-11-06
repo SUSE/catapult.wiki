@@ -7,6 +7,10 @@ You need to disable eirini with: ```ENABLE_EIRINI=false```
 
     $> [...] ENABLE_EIRINI=false make all
 
+### Deploy a cluster with Concourse
+
+    $> [...] CLUSTER_NAME=concourse make k8s module-extra-concourse
+
 ### Deploying SCFv3 (with cf-operator)
 
 Setting `SCF_OPERATOR=true` enables SCFv3 deployment.
