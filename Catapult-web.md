@@ -1,4 +1,4 @@
-# Catapult web
+
 
 Catapult has a simple web interface which can be used to deploy and connect to remote clusters.
 It works by polling the EKCP api and it can be deployed with:
