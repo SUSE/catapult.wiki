@@ -7,7 +7,7 @@ It works by polling the EKCP api and it can be deployed with:
 
 Catapult will create two docker containers, one for the webui, and one for syncing the data with EKCP (`catapult-sync` and `catapult-web`). 
 
-After the build  is done, you can access with your browser to [the Catapult-web dashboard](http://127.0.0.1:7060).
+After the build  is done, you can access with your browser to [the Catapult-web dashboard on http://127.0.0.1:7060](http://127.0.0.1:7060).
 
 
 
