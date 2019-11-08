@@ -18,5 +18,5 @@ $> CONFIG=$PWD/cap1.3.0.json BACKEND=backend make scf-deploy [..]
 `CONFIG` is the environment variable which defines the (full) path to the config file.
 Environment variables have precedence over the one specified in the deployment file.
 
-Note: the `BACKEND` setting cannot yet be annotated in the json as it is needed earlier in the process and it will be ignored. 
+Note: the `BACKEND` annotation in the deployment file will be ignored, as it is required in earlier preparation steps. It is strongly adviced to annotate it anyway in the deployment file. 
 
