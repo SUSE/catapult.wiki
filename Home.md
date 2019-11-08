@@ -13,6 +13,7 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 
 * [[First steps]]
 * [[Run in Docker]]
+* [[Catapult web]]
 
 ## Advanced topics!
 
