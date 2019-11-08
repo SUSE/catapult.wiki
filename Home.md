@@ -17,7 +17,8 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 ## Advanced topics!
 
 * [[Running options]]
-* [[Running SCF tests]] 
+* [[Deployment file]]
+* [[Running SCF tests]]
 * [[Build and run SCF]]
 * [[Build stemcells]]
 * [[Architecture and implementation]]
