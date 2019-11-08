@@ -1,4 +1,4 @@
-Catapult can read deployment options (*E.g.* the ones from [[Experimental deployments]], or [[Deploy an scf helm chart from a URL]] )from JSON config files. The config file is read and it is translated to environment variables, which are then available in all the following Catapult make targets. 
+Catapult can read deployment options (*E.g.* the ones from [[Experimental deployments]], or [[Deploy an scf helm chart from a URL]] ) directly from JSON config files. The config file is read and it is translated to environment variables, which are then available in all the following Catapult make targets. 
 
 A deployment file defines the Catapult options (*scf chart version, storageclass, features*) and the scenario of the cluster or scf. This mechanism can be used also to propagate environment variables in all the Catapult steps.
 
