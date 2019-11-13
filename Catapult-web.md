@@ -1,13 +1,13 @@
 ![Catapult web](https://i.imgur.com/5SK9KPn.png)
 
 Catapult has a simple web interface which can be used to deploy and connect to remote clusters by using a web terminal.
-It works by polling the EKCP api.
+It works by polling the [EKCP](https://github.com/mudler/ekcp) api.
 
 It can be deployed with:
 
     EKCP_HOST=ip:port make module-extra-catapult-web
 
-Catapult will create two docker containers, one for the webui, and one for syncing the data with EKCP (`catapult-sync` and `catapult-web`). 
+Catapult will create two docker containers, one for the webui, and one for syncing the data with [EKCP](https://github.com/mudler/ekcp) (`catapult-sync` and `catapult-web`). 
 
 
 ## Step by step instruction
@@ -19,11 +19,11 @@ Catapult-web needs an EKCP API to poll data about available kubernetes clusters.
     $> git clone https://github.com/mudler/ekcp
     $> cd ekcp
 
-Pick a KUBEHOST (your listening host/port)
+Pick a `KUBEHOST` (your listening host/port) and a `DOMAIN` (optionally, or just use default)
 
-    $> vim docker-compose.yml # Edit DOMAIN (pick one, reccomend to xip.io or nip.io) and KUBEHOST (your external IP)
+    $> vim docker-compose.yml
 
-Start EKCP:
+Start [EKCP](https://github.com/mudler/ekcp):
 
     $> docker-compose up -d
 
@@ -37,7 +37,7 @@ After the building is done, you can access with your browser to [the Catapult-we
 
 ### Add a cluster to catapult-web
 
-You can either create new kind clusters with the EKCP dashboard or reuse existing cluster, by uploading the kubeconfig to the EKCP api.
+You can either create new kind clusters with the [EKCP](https://github.com/mudler/ekcp) dashboard or reuse existing cluster, by uploading the kubeconfig to the [EKCP](https://github.com/mudler/ekcp) api.
 
 To import a kubeconfig file you can:
 
