@@ -40,7 +40,11 @@ After the building is done, you can access with your browser to [the Catapult-we
 You can either create new kind clusters with the EKCP dashboard or reuse existing cluster, by uploading the kubeconfig to the EKCP api.
 
 To import a kubeconfig file you can:
+
     curl -d "name=test&kubeconfig=$(base64 kubeconfig)" -X POST http://EKCP_HOST/api/v1/cluster/insert
 
 To create a new kind cluster:
+
     curl -d "name=test" -X POST http://EKCP_HOST:8030/new
+
+You can also deploy SCF automatically with kind: catapult-web reads a [[Deployment file]], that you can post from the form present for deployments.
