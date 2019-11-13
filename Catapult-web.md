@@ -48,3 +48,5 @@ To create a new kind cluster:
     curl -d "name=test" -X POST http://EKCP_HOST:8030/new
 
 You can also deploy SCF automatically with kind: catapult-web reads a [[Deployment file]], that you can post from the form present for deployments.
+
+After some sync time, the cluster will pop up in the catapult-web dashboard.
