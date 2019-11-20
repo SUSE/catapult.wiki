@@ -18,6 +18,7 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 ## Advanced topics!
 
 * [[Running options]]
+* [[Deployment parameters]]
 * [[Deployment file]]
 * [[Running SCF tests]]
 * [[Build and run SCF]]
