@@ -15,6 +15,8 @@ This pages collects the Catapult parameters which tweaks deployment configuratio
 - `ENABLE_EIRINI` (*bool*): Enable or disable deployments with Eirini
 - `SCF_CHART` (*string*): URL or local path to a chart (zip/tgz)
 - `DEFAULT_STACK` (*string*): Specify a default stack to deploy
+- `SCF_OPERATOR` (*bool*): Enable or disable deployments with [cf-operator](https://github.com/cloudfoundry-incubator/cf-operator)
+- `AUTOSCALER` (*bool*): Enables or disable deployments with the Autoscaler feature flag
 
 ## Concourse
 *Check [Concourse experimental deployment](https://github.com/SUSE/catapult/wiki/Experimental-deployments#deploy-a-cluster-with-concourse) for deployment notes*
