@@ -5,7 +5,7 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
 ## Getting a CaaSP4 on Openstack configured for CAP
 
-    $> BACKEND=caasp4os make caasp4os
+    $> BACKEND=caasp4os make k8s
 
 This target gives you a CaaSP4 cluster, plus added NFS server, on Openstack. It
 also configures the cluster for CAP.
