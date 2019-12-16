@@ -17,6 +17,8 @@ This pages collects the Catapult parameters which tweaks deployment configuratio
 - `DEFAULT_STACK` (*string*): Specify a default stack to deploy
 - `SCF_OPERATOR` (*bool*): Enable or disable deployments with [cf-operator](https://github.com/cloudfoundry-incubator/cf-operator)
 - `AUTOSCALER` (*bool*): Enables or disable deployments with the Autoscaler feature flag
+- `SCF_REPO` (*string*): It defines the SCF location. The `scf-build` target will clone the repository provided.
+- `SCF_BRANCH` (*string*): Branch which catapult should checkout the source code of SCF
 
 ## Concourse
 *Check [Concourse experimental deployment](https://github.com/SUSE/catapult/wiki/Experimental-deployments#deploy-a-cluster-with-concourse) for deployment notes*
