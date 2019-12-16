@@ -1,5 +1,4 @@
-:construction:  In progress
-
+Catapult has the `scf-build` target that can be used to build and deploy automatically SCF. The targets needs additional parameters to be provided (SCF repository, as can be a fork - and a branch). 
 
 ### Building and run SCFv1 from source against a stemcell
 
