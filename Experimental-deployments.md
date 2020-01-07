@@ -28,8 +28,7 @@ _here shown the required ones to connect successfully to the Gitea instance_
 
     $> [...] CLUSTER_NAME=ci DRONE_CLIENT_ID=<oauth_client_id> DRONE_CLIENT_SECRET=<oauth_secret> DRONE_ADMIN=<username> make module-extra-drone
 
-It will deploy the Drone Server + Drone Starlark converter plugin + Drone runner for kubernetes (which will use the kube cluster to execute pipelines)
-
+It will deploy the Drone Server + Drone Starlark converter plugin + Drone runner for kubernetes (which will use the kube cluster to execute pipelines) connected to the Gitea instance.
 
 ### Deploying SCFv3 (with cf-operator)
 
