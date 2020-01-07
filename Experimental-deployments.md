@@ -20,7 +20,7 @@ It is a half-automated target, extra steps are required from the browser to conc
 
     $> [...] CLUSTER_NAME=ci make k8s module-extra-gitea
 
-Follow the instructions printed in the terminal. You need to conclude the Gitea setup from the browser and create an oauth2 app. Setup also your user, keep a note of the secrets generated and username.
+Follow the instructions printed in the terminal. You need to conclude the Gitea setup from the browser and create an oauth2 app. Setup also your user, keep a note of the secrets generated and username (Don't forget to setup your ssh key too!)
 
 #### Deploy drone tweaking the settings accordingly
 
