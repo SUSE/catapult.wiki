@@ -11,6 +11,24 @@ You need to disable eirini with: ```ENABLE_EIRINI=false```
 
     $> [...] CLUSTER_NAME=concourse make k8s module-extra-concourse
 
+
+### Deploy a cluster with Gitea + Drone
+
+It is a half-automated target, extra steps are required from the browser to conclude the gitea setup.
+
+#### First deploy gitea
+
+    $> [...] CLUSTER_NAME=ci make k8s module-extra-gitea
+
+Follow the instructions printed in the terminal. You need to conclude the gitea setup from the browser and create an oauth2 app. Setup also your user, keep a note of the secrets generated and username.
+
+#### Deploy drone tweaking the settings accordingly
+
+_here shown the required ones to connect successfully to the gitea instance_
+
+    $> [...] CLUSTER_NAME=ci DRONE_CLIENT_ID=<oauth_client_id> DRONE_CLIENT_SECRET=<oauth_secret> DRONE_ADMIN=<username> make module-extra-drone
+
+
 ### Deploying SCFv3 (with cf-operator)
 
 Setting `SCF_OPERATOR=true` enables SCFv3 deployment.
