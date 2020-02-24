@@ -48,4 +48,10 @@ allows us to have several clusters deployed:
     $> BACKEND=kind CLUSTER_NAME=my-kind make all
     $> cd buildmy-kind; cf apps
 
-Now that we have tried a local deployment, check out in the wiki how it can be used to drive deployments on remote backends as well (e.g. CaaSP)!
+Each build folder contains a `bin/` folder, with clients downloaded to target your specific
+k8s cluster (`kubectl`, `cf-cli`, `helm`) and utilities needed by catapult make targets. Each
+build folder contains artifacts needed for deploying scf/kubecf, and artifacts created by the
+deployment.
+
+Now that we have tried a local deployment, check out in the wiki how it can be used to drive
+deployments on remote backends as well (e.g. CaaSP)!
