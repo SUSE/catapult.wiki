@@ -48,4 +48,4 @@ For specifics, see:
 * [[GKE]]
 * [[EKS]]
 * [[EKCP]]
-* [[Import your k8s cluster]]
+* [[Imported]]
