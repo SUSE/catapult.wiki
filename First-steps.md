@@ -45,6 +45,6 @@ These deployments will by default end in a folder called `build<backend>`, eg `b
 We can always customize the folder name by using the `CLUSTER_NAME` variable, which also
 allows us to have several clusters deployed:
 
-    $> BACKEND=kind CLUSTER_NAME=my-kind make all
+    $> BACKEND=kind CLUSTER_NAME=my-kind make all && cd buildmy-kind; cf apps
 
 Now that we have tried a local deployment, check out in the wiki how it can be used to drive deployments on remote backends as well (e.g. CaaSP)!
