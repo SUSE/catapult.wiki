@@ -41,7 +41,7 @@ Apart from kind, you can use other k8s backends with the `BACKEND` variable:
     or
     $> BACKEND=caasp4os make all
 
-This deployments will by default end in a folder called `build<backend>`, eg `buildgke`.
+These deployments will by default end in a folder called `build<backend>`, eg `buildgke`.
 We can always customize the folder name by using the `CLUSTER_NAME` variable, which also
 allows us to have several clusters deployed:
 
