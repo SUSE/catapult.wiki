@@ -1,13 +1,12 @@
 You can re-use an already running Kubernetes cluster in catapult, most of the make targets require only a kubeconfig. 
 
-Simply copy your kubeconfig into the build folder of the cluster:
+Simply provide a kubeconfig to the "imported" backend:
 
-    $> CLUSTER_NAME=<your-cluster-name> make buildir
-    $> cp <your-kubeconfig> build<your-cluster-name>/
+    $> CLUSTER_NAME=<your-cluster-name> BACKEND=imported KUBECFG=<abs path to kubeconfig> make k8s
 
 From now on you can call the other make targets regularly, by doing:
 
-    $> CLUSTER_NAME=<your-cluster-name> BACKEND=<yourbackend> make foo
+    $> CLUSTER_NAME=<your-cluster-name> make foo
 
 As usual, if you want to do manual stuff, install `direnv`, and do
 
@@ -19,7 +18,7 @@ and then `kubectl`, `cf` and the like.
 For some of the targets though, you need info that is outside of the cluster to be saved in a configmap. You would need to run:
 
     # Create k8s configmap
-    PUBLIC_IP=<public ip of the cluster>
+    PUBLIC_IP=<public ip of the CAP cluster, not the k8s cluster. Usually an ip of a worker>
     ROOTFS=overlay-xfs
     NFS_SERVER_IP=<as the tin says>
     NFS_PATH=<same>
@@ -39,6 +38,9 @@ For some of the targets though, you need info that is outside of the cluster to 
 ## Deleting the setup
 
     $> CLUSTER_NAME=<your-cluster-name> BACKEND=<yourbackend> make clean
+
+or
+
     $> rm -rf build<your-cluster-name>
 
 **Note** Since catapult doesn't know about the deployment of the cluster, you might need to delete it on your own.
