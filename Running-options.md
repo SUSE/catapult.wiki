@@ -38,7 +38,7 @@ To recover a kubeconfig from a previous deployment:
 
 You might want to tweak the values file after a deployment, to experiment e.g. different env variables or upgrade from another chart. You can do:
 
-    $> CHART_URL="xxx" DEFAULT_STACK=cflinuxfs3 make scf-chart scf-gen-config scf-upgrade
+    $> SCF_CHART="xxx" DEFAULT_STACK=cflinuxfs3 make scf-chart scf-gen-config scf-upgrade
 
 ### Overriding a default stack
 
