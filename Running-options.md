@@ -57,3 +57,16 @@ Once the deployment of [SCF](https://github.com/SUSE/scf) succeeded, you can als
 If you want to open up a terminal inside a pod running in the cluster, you can do:
 
     $> [..] make module-extra-terminal
+
+### Overriding scf-config-values
+
+One way to let override Catapult generated config file, is to specify the ```CONFIG_OVERRIDE``` parameter.
+
+e.g.:
+```bash
+export CONFIG_OVERRIDE=$(cat <<EOF
+sizing:
+  HA: true
+EOF
+)
+```
