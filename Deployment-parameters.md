@@ -20,6 +20,7 @@ This pages collects the Catapult parameters which tweaks deployment configuratio
 - `AUTOSCALER` (*bool*): Enables or disable deployments with the Autoscaler feature flag
 - `SCF_REPO` (*string*): It defines the SCF location. The `scf-build` target will clone the repository provided.
 - `SCF_BRANCH` (*string*): Branch which catapult should checkout the source code of SCF
+- `SCF_TESTGROUP`: (*bool*): Enable deployment of test instance group (used by smoke and cats tests)
 
 ## Concourse
 *Check [Concourse experimental deployment](https://github.com/SUSE/catapult/wiki/Experimental-deployments#deploy-a-cluster-with-concourse) for deployment notes*
