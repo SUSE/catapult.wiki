@@ -54,3 +54,5 @@ Additional parameters:
 
 **Note**: It needs Kubecf deployed with the instance test groups enabled. Specify `SCF_TESTGROUP=true` while doing the scf deployment.
 
+See [[KubeCF-testing]] for a step-by-step guide
+
