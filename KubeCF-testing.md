@@ -23,12 +23,13 @@ Alternatively, if you have a chart url: `CHART_URL="url" SCF_OPERATOR=true make 
 ## Run tests
 
 ### Run smoke tests
-See: https://github.com/SUSE/catapult/wiki/Running-SCF-tests#kubecf and https://github.com/SUSE/catapult/wiki/First-steps
+
 
 ```
 KUBECF_TEST_SUITE=smokes make tests-kubecf
 ```
 
+*See also: https://github.com/SUSE/catapult/wiki/Running-SCF-tests#kubecf and https://github.com/SUSE/catapult/wiki/First-steps for more information about parameters*
 ### Run cats
 
 ```
