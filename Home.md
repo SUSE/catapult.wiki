@@ -32,6 +32,7 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 * [[Manage multiple clusters]]
 * [[Deploy an scf helm chart from a URL]]
 * [[Experimental deployments]]
+* [[Creating clusters for pipelines]]
 
 ## Backends
 
