@@ -5,7 +5,7 @@ It works by polling the [EKCP](https://github.com/mudler/ekcp) api.
 
 It can be deployed with:
 
-    EKCP_HOST=ip:port make module-extra-catapult-web
+    $> EKCP_HOST=ip:port make module-extra-catapult-web
 
 Catapult will create two docker containers, one for the webui, and one for syncing the data with [EKCP](https://github.com/mudler/ekcp) (`catapult-sync` and `catapult-web`). 
 
