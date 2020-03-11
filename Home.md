@@ -34,7 +34,7 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 * [[Deployment parameters]]
 * [[Deployment file]]
 * [[Running SCF tests]]
-* [[Build and run SCF]]
+* [[Build and run SCF and KubeCF]]
 * [[Build stemcells]]
 * [[Architecture and implementation]]
 * [[Stratos]]
