@@ -132,19 +132,21 @@ Each folder (eg: backends, modules/{scf,stratos,tests,extra,experiments}) has it
 
 ## Loading the options and entering the buildfolder on each script
 
-Are passed as env vars. Them and their default values are sourced from: (in descendent order of priority)
+options are passed as env vars. Them and their default values are sourced from: (in descendent order of priority)
     
     backend/foo/defaults.sh  (if doing make k8s or make kubeconfig)
     modules/foo/defaults.sh
     include/defaults_global{,_private}.sh
     modules/common/defaults.sh
 
-Look at any script that is run by a substate. Eg: `modules/scf/scf-chart`. At the beginning there are 3 lines:
+Look at any script that is run by a substate. Eg: `make scf-chart` executes `modules/scf/scf-chart`. At the beginning there are 3 lines:
 ```
 . ./defaults.sh               # loads the module options
 . ../../include/common.sh     # loads general options, sets bash options, etc and at the end pushd into buildir
 . .envrc                      # we are now in buildir, load env vars to operate *only* against it (KUBECONFIG, etc)
 ```
+
+Now the script can continue doing operations inside the buildfolder; in the case of `make scf-chart`, download and untar the chart.
 
 ## Unit and integration tests
 
