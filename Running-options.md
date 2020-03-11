@@ -1,5 +1,4 @@
-See also `make help` and `make help-all`.
-
+See `make help` and `make help-all` for a comprehensive list.
 
 The make targets can be executed separated, but some of them depend on others having been run beforehand (eg: `make scf` needs a preexisting k8s cluster, obtained for example with `make k8s`).
 
