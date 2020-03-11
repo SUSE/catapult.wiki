@@ -17,7 +17,7 @@ Always in the catapult folder:
 
 Create a new kind cluster named `test1`:
 
-    $> [..] CLUSTER_NAME=test1 make kind
+    $> [..] CLUSTER_NAME=test1 make k8s
 
 Destroy `test2`:
 
