@@ -7,7 +7,7 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
 ## Getting a EKS cluster configured for CAP
 
-    $> BACKEND=eks make eks
+    $> BACKEND=eks make k8s
 
 This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform) to deploy a EKS cluster
 prepared for CAP. The cluster comes with Helm/Tiller installed, RBACs and
@@ -33,7 +33,7 @@ Since cap-terraform gives us so far a cluster with storageclass named `gp2`, one
 1. Deploy an eks cluster:
 
 ```
-    $> BACKEND=eks make eks
+    $> BACKEND=eks make k8s
 ```
 
 2. Get the charts and the `scf-config-values.yaml` file:
