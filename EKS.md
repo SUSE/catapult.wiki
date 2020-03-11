@@ -1,7 +1,4 @@
-
 # EKS
-
-**Note**: :construction: _manual steps required!_
 
 If you are running the make targets locally, be sure to have met the [[Local requirements]].
 
@@ -14,9 +11,9 @@ prepared for CAP. The cluster comes with Helm/Tiller installed, RBACs and
 a hostpath storageclass, yet the storageclass has for name `gp2`.
 
 The target downloads all needed aws binaries and authenticator plugins and
-sets them up in buildir/*.
+sets them up in `buildir/*`.
 
-Needs aws credentials present (normally at `~/.aws/credentials`).
+Needs aws predefined env vars for credentials present (see https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html).
 
 ## Destroying the deployment of EKS
 
@@ -27,6 +24,10 @@ corresponding `build` folder, please run:
 
 
 ## Deploying EKS and CAP on top
+
+
+**Note**: :construction: _manual steps required!_
+
 
 Since cap-terraform gives us so far a cluster with storageclass named `gp2`, one would need to:
 
