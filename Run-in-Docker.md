@@ -4,7 +4,8 @@ You can avoid installing Catapult dependencies (besides Docker) by using a prepa
     $> docker run -v /var/run/docker.sock:/var/run/docker.sock -ti --rm splatform/catapult:latest dind
 
 This will give you after a bit of waiting time a full bootstrapped SCF cluster, without any requirement except Docker.
-Fun fact, this is the same image that CIs using catapult use and run.
+
+Fun fact, this is the same image that CIs using catapult use and run. The image gets automatically created and uploaded by a pipeline every time there is commits in master that change the Dockerfile.
 
 Default user/pass: ```admin/password```
 
