@@ -130,7 +130,7 @@ It is safe to assume this API will not change.
 Each folder (eg: backends, modules/{scf,stratos,tests,extra,experiments}) has it's own Makefile, where additional targets are added. They can be run with `make private <module_path> <private target>`.
 
 
-## Options
+## Loading the options and entering the buildfolder on each script
 
 Are passed as env vars. Them and their default values are sourced from: (in descendent order of priority)
     
@@ -138,8 +138,6 @@ Are passed as env vars. Them and their default values are sourced from: (in desc
     modules/foo/defaults.sh
     include/defaults_global{,_private}.sh
     modules/common/defaults.sh
-
-### Loading options and entering the buildfolder on each script
 
 Look at any script that is run by a substate. Eg: `modules/scf/scf-chart`. At the beginning there are 3 lines:
 ```
