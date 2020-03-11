@@ -62,9 +62,8 @@ If you want to open up a terminal inside a pod running in the cluster, you can d
 
 ## Overriding scf-config-values
 
-One way to let override Catapult generated config file, is to specify the ```CONFIG_OVERRIDE``` parameter.
+One way to let override Catapult generated config file, is to specify the ```CONFIG_OVERRIDE``` parameter:
 
-e.g.:
 ```bash
 export CONFIG_OVERRIDE=$(cat <<EOF
 sizing:
