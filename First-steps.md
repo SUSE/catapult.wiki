@@ -15,7 +15,7 @@ At the end of the process you will have SCF installed inside the build folder, w
 
     $> make scf-login
 
-If you want to interact with your k8s cluster manually (e.g. running `kubectl` commands) or perform more `cf` functions, you can `cd buildking`, or `source ./buildking/.envrc` or source the envrc, which contains the env vars needed for kubectl, helm, cfcli etc:
+If you want to interact with your k8s cluster manually (e.g. running `kubectl` commands) or perform more `cf` functions, you can `cd buildkind`, or `source ./buildkind/.envrc` or source the envrc, which contains the env vars needed for kubectl, helm, cfcli etc:
 
     $> pushd buildkind
     $> source .envrc
