@@ -35,7 +35,6 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 * [[Deployment file]]
 * [[Running SCF tests]]
 * [[Build and run SCF and KubeCF]]
-* [[Build stemcells]]
 * [[Architecture and implementation]]
 * [[Stratos]]
 * [[KubeCF testing]]
@@ -46,14 +45,14 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 * [[Manage multiple clusters]]
 * [[Deploy an scf helm chart from a URL]]
 * [[Experimental deployments]]
-* [[Creating clusters for pipelines]]
 
 ## Backends
 
 The default backend is `kind`. For all backends, one can do:
 
-    $> BACKEND=<backend name> make k8s
-    $> BACKEND=<backend name> make all
+    $> BACKEND=<backend name> make k8s # creates from scratch
+    $> BACKEND=<backend name> make kubeconfig # imports kubeconfig
+    $> BACKEND=<backend name> make all # creates cluster and deploys scf
     $> BACKEND=<backend name> make clean
 
 For specifics, see:
