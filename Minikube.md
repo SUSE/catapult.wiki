@@ -1,3 +1,4 @@
+:construction: in construction :construction: 
 
 Minikube allows you to have a k8s cluster with either docker, containerd, or
 cri-o. By default you will get docker as container runtime, but you can select
@@ -25,3 +26,7 @@ To start or stop the deployment, maybe because you are using a laptop, or don't 
 or
 
     $> [..] BACKEND=minikube make start
+
+## All minikube options and defaults
+
+As usual, in `backend/minikube/defaults.sh`.
