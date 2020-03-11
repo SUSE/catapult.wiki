@@ -1,15 +1,16 @@
 
-You can avoid to run all those jibberish (only if you don't care of your docker environment!) and have the same deployment using the catapult docker image with:
+You can avoid installing Catapult dependencies (besides Docker) by using a prepackaged catapult docker image:
 
     $> docker run -v /var/run/docker.sock:/var/run/docker.sock -ti --rm splatform/catapult:latest dind
 
 This will give you after a bit of waiting time a full bootstrapped SCF cluster, without any requirement except Docker.
+Fun fact, this is the same image that CIs using catapult use and run.
 
 Default user/pass: ```admin/password```
 
 ### From the docker image
 
-You can build locally a docker image with catapult:
+You can build the catapult docker image locally:
 
     $> make image
 
@@ -17,7 +18,7 @@ Or you can use the docker image already built to start a cluster:
 
     $> docker run -v /var/run/docker.sock:/var/run/docker.sock --rm -ti splatform/catapult:latest dind
 
-To teardown:
+To tear it down:
 
     $> docker run -v /var/run/docker.sock:/var/run/docker.sock --rm -ti splatform/catapult:latest force-clean
 
