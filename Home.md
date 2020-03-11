@@ -3,9 +3,22 @@ Welcome to the wiki!
 **catapult** manages the deployment lifecycle of CAP in various Kubernetes backends. 
 
 # Description
-It aims to reproduce local environment in other platforms, mostly for development, demos and QA. Allows to control remote backends and replicate the deployments.
- 
-Uses kind (or caasp, minikube, GKE...) to spin up a local kubernetes cluster from your Docker host with SCF, and comes also with a docker image to handle oneline deployments.
+
+Catapult is a CI implementation for [KubeCF](https://github.com/SUSE/kubecf),
+[SCF](https://github.com/SUSE/scf) &
+[Stratos](https://github.com/cloudfoundry/stratos),
+designed from the ground-up to work locally. This allows iterating and using it
+for manual tests and development of the product, in addition to running it in
+your favourite CI scheduler (Concourse, Gitlab…).
+
+Catapult supports several k8s backends: can create CaaSP4, GKE, EKS clusters on its
+own, and you can bring your own cluster with the "imported" backend.
+
+It is implemented as a little lifecycle manager (a finite state machine), written
+with Makefiles and Bash scripts.
+
+The deployments achieved with Catapult are not production ready; don't expect
+them to be in the future either. They are for developing and testing.
 
 Given that it has defined states and is non-interactive, it's well suited in a CI.
 
@@ -25,6 +38,7 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 * [[Build stemcells]]
 * [[Architecture and implementation]]
 * [[Stratos]]
+* [[KubeCF testing]]
 
 # Deployment setups
 
