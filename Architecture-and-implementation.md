@@ -150,4 +150,4 @@ Look at any script that is run by a substate. Eg: `modules/scf/scf-chart`. At th
 
 ## Unit and integration tests
 
-Catapult has it's own unit and integration tests, run by `make catapult-test`. They use [shunit2](https://github.com/kward/shunit2/). Running `make catapult-test` runs also `make catapult-lint`, which lints for shell and yaml errors.
+Catapult has its own unit and integration tests, run by `make catapult-test`. They use [shunit2](https://github.com/kward/shunit2/). Running `make catapult-test` runs also `make catapult-lint`, which lints for shell and yaml errors.
