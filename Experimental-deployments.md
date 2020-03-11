@@ -1,3 +1,9 @@
+See all options and they defaults once you deploy a cluster in `buildfoo/defaults.sh`.
+Or look at all of the `{backend,modules}/*/defaults.sh`.
+
+
+## Examples
+
 
 ### Deploying with Diego
 
