@@ -21,6 +21,15 @@ AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 AWS_DEFAULT_REGION=us-west-2
 ``` 
 
+If you want to use existing credentials e.g. n your home directory, you can run
+
+```
+AWS_ACCESS_KEY_ID=$(grep aws_access_key_id ~/.aws/credentials | awk '{ print $3 }')
+AWS_SECRET_ACCESS_KEY=$(grep aws_secret_access_key ~/.aws/credentials | awk '{ print $3 }')
+AWS_DEFAULT_REGION=$(grep region ~/.aws/config | awk '{ print $3 }')
+```
+
+
 ## Destroying the deployment of EKS
 
 Since the infrastructure is living on EKS, instead of deleting the
