@@ -16,8 +16,9 @@ sets them up in `buildir/*`.
 Needs aws predefined env vars for credentials present (see https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html), e.g.:
 
 ```
-export AWS_CONFIG_FILE="~/.aws/config"
-export AWS_SHARED_CREDENTIALS_FILE="~/.aws/config"
+AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+AWS_DEFAULT_REGION=us-west-2
 ``` 
 
 ## Destroying the deployment of EKS
