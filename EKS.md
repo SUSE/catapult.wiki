@@ -13,7 +13,12 @@ a hostpath storageclass, yet the storageclass has for name `gp2`.
 The target downloads all needed aws binaries and authenticator plugins and
 sets them up in `buildir/*`.
 
-Needs aws predefined env vars for credentials present (see https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html).
+Needs aws predefined env vars for credentials present (see https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html), e.g.:
+
+```
+export AWS_CONFIG_FILE="~/.aws/config"
+export AWS_SHARED_CREDENTIALS_FILE="~/.aws/config"
+``` 
 
 ## Destroying the deployment of EKS
 
