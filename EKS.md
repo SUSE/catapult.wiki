@@ -43,6 +43,10 @@ corresponding `build` folder, please run:
 
 **Note**: :construction: _manual steps required!_
 
+**Note**: for deploying CAP2.0 / kubecf you need to upgrade helm to version 3 first by creating a copy of the build folder with an upgraded helm binary with:
+
+```HELM_VERSION=v3.1.1 BACKEND=eks KUBECFG=build${EXISTING_CLUSTER_NAME}/kubeconfig make kubeconfig```
+
 
 Since cap-terraform gives us so far a cluster with storageclass named `gp2`, one would need to:
 
