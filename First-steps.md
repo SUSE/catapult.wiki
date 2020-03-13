@@ -21,7 +21,7 @@ If you want to interact with your k8s cluster manually (e.g. running `kubectl` c
     $> source .envrc
     $> kubectl get pods …
 
-Your kubeconfig will be in `buildkind/kubeconfig`. You can also install `direnv`, and the `.envrc` will get loaded automatically when you enter the build dir, and unloaded when you exit, instead of needing to source the `.envrc`.
+Your kubeconfig will be in `buildkind/kubeconfig`. You can also install `direnv` (and configure it by adding an `eval "$(direnv hook zsh)"` or the like to your shell config), and the `.envrc` will get loaded automatically when you enter the build dir, and unloaded when you exit, instead of needing to source the `.envrc`.
 
 To try out your SCF install, you can push a sample app by
 
