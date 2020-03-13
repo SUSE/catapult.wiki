@@ -1,13 +1,14 @@
 ## Goals
 
-- Run entirely locally. Allows usage for development of SCF, and iterating development on catapult itself.
+- Run entirely locally: allows usage for development of SCF, and iterating development on catapult itself.
 - Included linting, unit tests and integration tests of Catapult: allows iterating on catapult without breaking the pipelines.
 - Non-interactive interface that can be used as basis for automation (eg, a pipeline).
-- Defined persistent states. The state of the system is represented by the files inside of the `build<CLUSTER_NAME> folder`, and not ephemeral
-- Idempotent state transitions. Running the same command should net you with an equivalent state, and not break the cluster. Allows for easy reusing of states, as one can always be sure of the current state. *eg: being able to call make scf-clean to get a clean slate, or being able to run scf-gen-config as much as needed, giving you the same scf-config-values*.
-- Conscious separation of public and private API: public API is not bound to change and useful for automation such as pipelines, and private API allows for expanding functionality seamlessly in the background.
-- Deferring decision taking until the last possible moment, to reduce complexity by not depending on pre-existing conditions *eg: deploying a k8s backend doesn't need information about scf or stratos, and should work separately*.
+- Defined persistent states: the state of the system is represented by the files inside of the `build<CLUSTER_NAME> folder`, and not ephemeral inside a process. Allows inspecting deployments in pipelines easier, and simpler abstractions.
+- Idempotent state transitions: Executing the same state transition nets you with an equivalent state, and doesn't break the cluster. Allows for easy reusing of states, as one can always be sure of the current state. *eg: being able to call several times make scf-clean to get a clean slate without breaking the cluster, or being able to run scf-gen-config as much as needed, giving you the same `scf-config-values.yaml`*.
+- Conscious separation of public and private API: public API is not bound to change and useful for automation such as pipelines, and private API allows for expanding state functionality seamlessly in the background.
+- Defer decision taking until the last possible moment, to reduce complexity by not depending on pre-existing conditions: *eg: deploying a k8s backend doesn't need information about scf or stratos, and should work separately*.
 - Leverage existing solutions to deploy k8s and scf such as [cap-terraform](https://github.com/SUSE/cap-terraform) and [ekcp](https://github.com/mudler/ekcp).
+- Write it on a common denominator for all engineers: bash shell scripts, simple utilities.
 
 ## Architecture & implementation
 
