@@ -38,20 +38,6 @@ corresponding `build` folder, please run:
     $> BACKEND=eks make clean
 
 
-## Deploying EKS and CAP 2 on top
-
-As helm is required to be version 3 for a CAP 2 deployment, but the helm version used in the terraform deployment is version 2, you need to upgrade the helm version for your cluster before you can deploy CAP 2.
-
-This is done by creating a copy of the build dir for your cluster and updating the helm client in there
-```
-HELM_VERSION=v3.1.1 \
-SCF_OPERATOR=true \
-CLUSTER_NAME=<name for the copy of your original catapult created eks cluster> \
-BACKEND=eks \
-KUBECFG=<full path to the kubeconfig file of you existing catapult deployed eks cluster> \
-make scf
-``` 
-
 ## Deploying EKS and CAP 1.5 on top
 
 
