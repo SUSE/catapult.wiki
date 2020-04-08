@@ -48,11 +48,17 @@ There is a target to run tests from the instance groups deployed within the char
     $> [..] make tests-kubecf
 
 Additional parameters:
-- **KUBECF_NAMESPACE**: Kubecf namespace (defaults to scf)
-- **KUBECF_TEST_SUITE**: Test suite to trigger ( can be either `smokes` or `cats`)
-- **KUBECF_CHECKOUT**: Absolute path pointing to a kubecf checkout
+- **KUBECF_NAMESPACE**: Kubecf namespace (Defaults to `scf`).
+- **KUBECF_TEST_SUITE**: Test suite to trigger (Can be either `smokes`, `cats`, `brain`, or `sits`).
+- **KUBECF_CHECKOUT**: Absolute path pointing to a kubecf checkout.
+
+- **BRAIN_INORDER**: `true`/`false` (default). True forces deterministic sequential execution.
+- **BRAIN_VERBOSE**: `true`/`false` (default). True forces full logging even for passing test cases.
+- **BRAIN_EXCLUDE**: Regexp pattern to select test cases to skip. Default `_test.rb`.
+- **BRAIN_INCLUDE**: Regexp pattern to select test cases to run. Default empty.
 
 **Note**: It needs Kubecf deployed with the instance test groups enabled. Specify `SCF_TESTGROUP=true` while doing the scf deployment.
 
-See [[KubeCF-testing]] for a step-by-step guide
+**Attention**: :warning: The `BRAIN_...` parameters must be __known/set at the time of deployment__ to have an effect. Setting them just when invoking the brain tests is too late.
 
+See [[KubeCF-testing]] for a step-by-step guide
