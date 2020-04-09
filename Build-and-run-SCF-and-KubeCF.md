@@ -16,6 +16,12 @@ The targets accepts additional parameters:
        SCF_BRANCH=master \
        make k8s scf-build
 
+### Build and run kubecf from local checkout with whatever changes
+    $> ENABLE_EIRINI=true \
+       SCF_LOCAL=<abs path to your kubecf repo> \
+       SCF_OPERATOR=true \
+       make k8s scf-build
+
 ### Build and run kubecf with Eirini
 
     $> ENABLE_EIRINI=true \
@@ -29,12 +35,6 @@ The targets accepts additional parameters:
        SCF_REPO="https://github.com/SUSE/kubecf" \
        SCF_OPERATOR=true \
        SCF_BRANCH=<foo> \
-       make k8s scf-build
-
-### Build and run kubecf from local checkout with whatever changes
-    $> ENABLE_EIRINI=true \
-       SCF_LOCAL=<abs path to your kubecf repo> \
-       SCF_OPERATOR=true \
        make k8s scf-build
 
 ## SCF
