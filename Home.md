@@ -61,5 +61,6 @@ For specifics, see:
 * [[Caasp]]
 * [[GKE]]
 * [[EKS]]
+* [[AKS]]
 * [[EKCP]]
 * [[Backend "imported"]]
