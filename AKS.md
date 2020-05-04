@@ -18,7 +18,7 @@ prepared for CAP.
 
 The target downloads all needed azure-cli binaries and sets them up in `buildir/*`.
 
-Needs the usual Azure credentials present as env vars. You can build a file to source previous to using catapult. Eg:
+Needs the usual Azure credentials present as env vars (to find them, create an auth token, called principal, in Azure UI). You can build a file to source previous to using catapult. Eg:
 ```
 $ cat set-az-env.sh
 export ARM_CLIENT_ID=bad65db-dead-beef-deed-badb5adb65
