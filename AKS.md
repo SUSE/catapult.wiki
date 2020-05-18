@@ -6,8 +6,10 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
 You need to have a local ssh-agent with your key added for terraform to be able to add it to the created nodes:
 
-```eval "$(ssh-agent)"
-ssh-add your_keyfile```
+```
+eval "$(ssh-agent)"
+ssh-add your_keyfile
+```
 
 
 ## Getting a AKS cluster configured for CAP
