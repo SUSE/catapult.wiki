@@ -28,7 +28,14 @@ export ARM_TENANT_ID=asdasd-deed-dede-aabdb-7867657657a8bad
 export ARM_SUBSCRIPTION_ID=f892734897-4352-adbd-adbd-76ab7d67b575d
 export TF_VAR_client_id=$ARM_CLIENT_ID
 export TF_VAR_client_secret=$ARM_CLIENT_SECRET
+```
 
+```
+$ cat set-az-env.sh
+export AZURE_TENANT_ID=bad65db-dead-beef-deed-badb5adb65
+export AZURE_PASSWORD=deaddead-beed-deed-324d-23423d2as3
+export AZURE_TENANT_ID=asdasd-deed-dede-aabdb-7867657657a8bad
+export AZURE_APP_ID=f892734897-4352-adbd-adbd-76ab7d67b575d
 ```
 
 ## Destroying the deployment of AKS
