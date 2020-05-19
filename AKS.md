@@ -16,8 +16,8 @@ ssh-add your_keyfile
 
     $> BACKEND=aks \
        AZURE_DNS_JSON=<abs path to a json containing the principal creds able to change DNS zones> \
-       AZURE_RESOURCE_GROUP=<your personal resource group in azure> \
-       AZURE_DNS_RESOURCE_GROUP=susecap-domain \
+       AZURE_RESOURCE_GROUP=<name of the resource group to be created> \
+       AZURE_DNS_RESOURCE_GROUP=<name of an existing resource group with dns domain names configured>  \
        make k8s
 
 This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform) to deploy an AKS cluster
