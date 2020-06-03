@@ -7,9 +7,8 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
     $> BACKEND=gke GKE_CRED_JSON=<cred json file> make k8s
 
-This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform) to deploy a GKE cluster
-prepared for CAP. The cluster comes with Helm/Tiller installed, RBACs and
-a hostpath storageclass.
+This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform/tree/cap-ci) to deploy a GKE cluster
+prepared for CAP.
 
 The target downloads all needed gcloud binaries and sets them up in `buildir/*`.
 
