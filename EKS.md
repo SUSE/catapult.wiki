@@ -4,9 +4,9 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
 ## Getting a EKS cluster configured for CAP
 
-    $> EKS_ZONE_NAME=<name of dns zone> EKS_ZONE_ID=<id of dns zone> EKS_ZONE_POLICY=<dns zone policy> BACKEND=eks make k8s
+    $> EKS_ZONE_NAME=<name of dns zone> EKS_ZONE_ID=<id of dns zone> BACKEND=eks make k8s
 
-EKS_ZONE_NAME, EKS_ZONE_ID and EKS_ZONE_POLICY are required for automatic addition of dns entries on aws zone53. You can find the values in the aws route53 web console.
+EKS_ZONE_NAME and EKS_ZONE_ID are required for automatic addition of dns entries on aws zone53. You can find the values in the aws route53 web console.
 
 This target leverages [CAP-Terraform](https://github.com/SUSE/cap-terraform) to deploy a EKS cluster
 prepared for CAP. The cluster comes with Helm/Tiller installed, RBACs and
