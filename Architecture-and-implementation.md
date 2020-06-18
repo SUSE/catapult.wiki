@@ -12,7 +12,7 @@
 
 ## Architecture & implementation
 
-Catapult is a finity state machine, implemented with bash scripts and Makefiles.
+Catapult is a finite state machine, implemented with bash scripts and Makefiles.
 
 A simplified vision is:
 
