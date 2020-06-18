@@ -5,15 +5,15 @@ Clone this repository locally:
 
     $> git clone https://github.com/SUSE/catapult && cd catapult
 
-We will spawn a deployment of [SCF](https://github.com/SUSE/scf) locally, by spawning also a local Kubernetes cluster with docker: by default catapult uses [kind](https://github.com/kubernetes-sigs/kind). When you create a new cluster, a new directory `build<clustername>/` (in our case `buildkind`) will be created inside, after the kubernetes cluster is up and ready.
+We will spawn a deployment of [KubeCF](https://github.com/SUSE/kubecf) locally, by spawning also a local Kubernetes cluster with docker: by default catapult uses [kind](https://github.com/kubernetes-sigs/kind). When you create a new cluster, a new directory `build<clustername>/` (in our case `buildkind`) will be created inside, after the kubernetes cluster is up and ready.
 
-Deploying [SCF](https://github.com/SUSE/scf) from the latest public chart is as simple as:
+Deploying [KubeCF](https://github.com/SUSE/kubecf) from the latest public chart is as simple as:
 
     $> make all
 
-At the end of the process you will have SCF installed inside the build folder, with everything you need to interact with the deployment. Now we can log into CloudFoundry to be able to `cf push`:
+At the end of the process you will have KubeCF installed inside the build folder, with everything you need to interact with the deployment. Now we can log into CloudFoundry to be able to `cf push`:
 
-    $> make scf-login
+    $> make kubecf-login
 
 If you want to interact with your k8s cluster manually (e.g. running `kubectl` commands) or perform more `cf` functions, you can `cd buildkind`, or `source ./buildkind/.envrc` or source the envrc, which contains the env vars needed for kubectl, helm, cfcli etc:
 
@@ -23,13 +23,13 @@ If you want to interact with your k8s cluster manually (e.g. running `kubectl` c
 
 Your kubeconfig will be in `buildkind/kubeconfig`. You can also install `direnv` (and configure it by adding an `eval "$(direnv hook zsh)"` or the like to your shell config), and the `.envrc` will get loaded automatically when you enter the build dir, and unloaded when you exit, instead of needing to source the `.envrc`.
 
-To try out your SCF install, you can push a sample app by
+To try out your KubeCF install, you can push a sample app by
 
     $> make sample
 
-You can now delete your scf deployment by doing:
+You can now delete your KubeCF deployment by doing:
 
-    $> make scf-clean
+    $> make kubecf-clean
 
 Or the full kind deployment by:
 
@@ -50,7 +50,7 @@ allows us to have several clusters deployed:
 
 Each build folder contains a `bin/` folder, with clients downloaded to target your specific
 k8s cluster (`kubectl`, `cf-cli`, `helm`) and utilities needed by catapult make targets. Each
-build folder contains artifacts needed for deploying scf/kubecf, and artifacts created by the
+build folder contains artifacts needed for deploying kubecf/scf, and artifacts created by the
 deployment.
 
 Now that we have tried a local deployment, check out in the wiki how it can be used to drive
