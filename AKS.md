@@ -31,7 +31,7 @@ prepared for CAP.
 
 The target downloads all needed azure-cli binaries and sets them up in `buildir/*`.
 
-## Destroying the deployment of AKS (currently broken: https://github.com/SUSE/catapult/issues/213)
+## Destroying the deployment of AKS
 
 Since the infrastructure is living on AKS, instead of deleting the
 corresponding `build` folder, please run:
