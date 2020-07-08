@@ -7,10 +7,10 @@ If you are running the make targets locally, be sure to have met the [[Local req
 
     $> BACKEND=caasp4os make k8s
 
-This target gives you a CaaSP4 cluster, plus added NFS server, on Openstack. It
+This target gives you a CaaSP4 cluster, using k8s CPI, on Openstack. It
 also configures the cluster for CAP.
 
-It creates a docker skuba punctured image with the CaaSP4 product: certain paths are mounted as volumes so the container can access the host, the host env is passed for ssh-agent, and /etc/passwd is passed so the container can seamlessly create files in the host.
+For the skuba client, it creates a docker skuba punctured image with the CaaSP4 product: certain paths are mounted as volumes so the container can access the host, the host env is passed for ssh-agent, and /etc/passwd is passed so the container can seamlessly create files in the host.
 
 With it, it
 spawns the Openstack infrastructure by Terraform, bootstraps the cluster with
@@ -28,9 +28,9 @@ corresponding `build` folder, please run:
 
     $> BACKEND=caasp4os make clean
 
-which first destroys the k8s storageclass (allowing a shared NFS server to
-dispose of the shares) and then destroys the infrastructure on Openstack with
-Terraform.
+which first destroys the k8s storageclass (note that Openstack CPI integration
+doesn't clean the cinder volumes automatically) and then destroys the infrastructure
+on Openstack with Terraform.
 
 ## Deploying CaaSP4 and CAP on top
 
