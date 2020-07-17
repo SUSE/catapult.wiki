@@ -13,7 +13,7 @@ Default user/pass: ```admin/password```
 
 You can build the catapult docker image locally:
 
-    $> make image
+    $> make catapult-image
 
 Or you can use the docker image already built to start a cluster:
 
