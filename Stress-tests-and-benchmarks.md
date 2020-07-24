@@ -18,7 +18,9 @@ If you already are logged in and have an app deployed that you want the test to 
 It also is possible to change the test parameters, the defaults are
 
 `TEST_CONCURRENCY=2
+
 TEST_RATE=-2
+
 TEST_DURATION=20m`
 
 You can just pass your own values like e.g.
