@@ -1,6 +1,6 @@
 ## Basic stress test and benchmark
 
-Catapult can be used to run a small stress tool from https://github.com/mudler/cf-benchmark-tools which does use ([hey](https://github.com/rakyll/hey)) to create load on the cf endpoints. It also records reply times to detect unusual slowdowns.
+Catapult can be used to run a small stress tool from https://github.com/mudler/cf-benchmark-tools which does use [hey](https://github.com/rakyll/hey) to create load on the cf endpoints. It also records reply times to detect unusual slowdowns.
 
 ### Running it after a fresh deployment
 
