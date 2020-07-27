@@ -31,7 +31,7 @@ You can just pass your own values like e.g.
 
 ## Load tests and system benchmark
 
-In order to benchmark the system when being under different load, we run a spring music app and create a defined load using [locust](https://locust.io) while recording CPU, Memory and disk IO for nodes and pods. This data is collected via __to be determined__.
+In order to benchmark the system when being under different load, we run a spring music app and create a defined load using [locust](https://locust.io) while recording CPU, Memory and disk IO for nodes and pods. This data is collected via prometheus/grafana.
 
 **Draft**
 
