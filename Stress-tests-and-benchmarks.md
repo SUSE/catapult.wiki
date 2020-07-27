@@ -1,4 +1,4 @@
-## Basic stress test and benchmark
+## Basic stress test and api benchmark
 
 Catapult can be used to run a small stress tool from https://github.com/mudler/cf-benchmark-tools which does use [hey](https://github.com/rakyll/hey) to create load on the cf endpoints. It also records reply times to detect unusual slowdowns.
 
@@ -27,8 +27,10 @@ You can just pass your own values like e.g.
 
 `TEST_DURATION=1m CLUSTER_NAME=chuller make tests-stress-benchmark`
 
+**Draft**
+## Load tests and system benchmark
 
-
-
+In order to benchmark the system when being under different load, we run a spring music app and create a defined load using [locust](https://locust.io) while recording CPU, Memory and disk IO for nodes and pods. This data is collected via __to be determined__.
+**Draft**
 
 
