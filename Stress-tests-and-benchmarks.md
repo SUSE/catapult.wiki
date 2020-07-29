@@ -33,6 +33,20 @@ You can just pass your own values like e.g.
 
 In order to benchmark the system when being under different load, we run a spring music app and create a defined load using [locust](https://locust.io) while recording CPU, Memory and disk IO for nodes and pods. This data is collected via prometheus/grafana.
 
+### Preparation of a java app with db
+
+* Prepare cloudfoundry
+```
+make kubecf-login
+make kubecf-minibroker
+make metrics
+```
+
+* deploy https://github.com/cloudfoundry-samples/spring-music
+* `pip3 install locust`
+* checkout https://github.com/SUSE/cf-ci/tree/sroy/spring-music-141-load-tests
+
+
 **Draft**
 
 
