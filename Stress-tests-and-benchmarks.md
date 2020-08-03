@@ -39,6 +39,7 @@ In order to benchmark the system when being under different load, we run a sprin
 ```
 make kubecf-login
 make kubecf-minibroker
+make stratos
 make metrics
 ```
 
