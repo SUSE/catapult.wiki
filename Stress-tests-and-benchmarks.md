@@ -39,11 +39,11 @@ In order to benchmark the system when being under different load, we run a sprin
 ```
 make kubecf-login
 make kubecf-minibroker
+SAMPLE_APP_REPO=https://github.com/cloudfoundry-samples/spring-music make sample
 make stratos
 make metrics
 ```
 
-* deploy https://github.com/cloudfoundry-samples/spring-music
 * `pip3 install locust`
 * checkout https://github.com/SUSE/cf-ci/tree/sroy/spring-music-141-load-tests
 
