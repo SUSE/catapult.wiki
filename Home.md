@@ -38,6 +38,7 @@ Given that it has defined states and is non-interactive, it's well suited in a C
 * [[Architecture and implementation]]
 * [[Stratos]]
 * [[KubeCF testing]]
+* [[Installing CAP to an "airgapped" cluster]]
 
 # Deployment setups
 
