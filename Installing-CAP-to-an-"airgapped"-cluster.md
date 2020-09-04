@@ -25,7 +25,7 @@ Usage notes: An airgapped mode can be applied to an already existing cluster (un
 Technical details:
 Initially the attempt to add an airgap mode consisted of adding iptables rules which prevented the CaaSP nodes from directing network traffic outside of the local network. This worked fine for system-level CaaSP services and ensured images were being pulled from the mirror registry; however, it became apparent that containers were still able to talk to the greater internet. The CiliumNetworkPolicy now created as part of the airgap settings [here](https://github.com/SUSE/catapult/blob/dd3568dd977467937bc48b2d86a1c1651dc63051/modules/experimental/cilium-block-egress.yaml) restricts wider internet communication while allowing inter-pod and intranet communication.
 
-An example of how to mirror the images to a custom `DOCKER_REGISTRY` can be found below, and will need to be run for both cf-operator and kubecf `imagelist.txt`s. Note that this same `DOCKER_REGISTRY` variable needs to be set when depl
+An example of how to mirror the images to a custom `DOCKER_REGISTRY` (using the same `DOCKER_REGISTRY` variable that needs to be set when deploying kubecf) can be found below, and will need to be run for both cf-operator and kubecf `imagelist.txt`s.
 
 ```
 for image in $(cat $IMAGELIST); do
