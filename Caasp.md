@@ -12,6 +12,9 @@ also configures the cluster for CAP.
 
 For the skuba client, it creates a docker skuba punctured image with the CaaSP4 product: certain paths are mounted as volumes so the container can access the host, the host env is passed for ssh-agent, and /etc/passwd is passed so the container can seamlessly create files in the host.
 
+:warning: this means that you _need_ a setup that allows for starting the container with those mounts. For example, OSX docker installation does not easily allow this :warning: 
+
+
 With it, it
 spawns the Openstack infrastructure by Terraform, bootstraps the cluster with
 skuba (the CaaSP4 cli), and configures and prepares the cluster for cap by
